@@ -343,8 +343,9 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('.spc-btn[data-cta]'); if (!a) return;
     var k = a.getAttribute('data-cta'), pos = a.getAttribute('data-pos') || 'cta';
-    track(k === 'quote' ? 'cta_quote' : 'cta_kakao', pos);
+    track(k === 'quote' ? 'cta_quote' : (k === 'lecture' ? 'cta_lecture' : 'cta_kakao'), pos);
     if (k === 'quote' && typeof window.spOpenInquiry === 'function') { e.preventDefault(); window.spOpenInquiry(); }
+    if (k === 'lecture') { e.preventDefault(); if (typeof window.spOpenLecture === 'function') window.spOpenLecture(); else if (typeof window.spOpenInquiry === 'function') window.spOpenInquiry(); else location.href = '/contact/'; }   /* 218: AI-UX강의 = 강의 신청 창 */
   });
   /* 화면 폭이 768px 경계를 넘으면(회전·창 크기) 새로 그림 */
   try { MQ.addEventListener('change', function () { location.reload(); }); } catch (e) {}
