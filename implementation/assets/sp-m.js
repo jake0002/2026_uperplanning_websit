@@ -356,3 +356,78 @@
   try { MQ.addEventListener('change', function () { location.reload(); }); } catch (e) {}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+/* 221: 문의 창·문의하기 폼 — 문의 서비스 선택(복수) + 서비스 페이지 견적 항목 자동 입력. 전송값은 기존 문의내용(message)에 한 줄로 붙음(서버·폼 변경 없음) */
+(function () {
+  var SVC = ['UX리서치', 'UX컨설팅', 'UX기획/디자인', 'UX라이팅', '웹/앱 개발', '퍼블리싱·HTML 변환', '기타'];
+  var PAGE = {
+    '/ux-research/': ['UX리서치', 'UX리서치 견적 문의', ['조사 목적', '인터뷰 대상자 조건', '결과 필요 시점']],
+    '/ux-design/': ['UX기획/디자인', 'UX기획/디자인 견적 문의', ['서비스 개요와 진행 단계', '의뢰 범위', '일정과 예산 집행 방식']],
+    '/web-app-development/': ['웹/앱 개발', '웹/앱 개발 견적 문의', ['서비스 개요', '의뢰 범위', '오픈 목표 일정']],
+    '/ux-writing/': ['UX라이팅', 'UX라이팅 견적 문의', ['적용 서비스', '의뢰 범위', '적용 일정']],
+    '/ux-blog/app-development-cost-by-type-timeline/': ['웹/앱 개발', '앱 개발 견적 문의', ['서비스 개요', '의뢰 범위', '오픈 목표 일정']],
+    '/ux-blog/product-detail-page-html-conversion-seo/': ['퍼블리싱·HTML 변환', 'HTML 변환 견적 문의', ['적용 몰(오픈마켓·자사몰 등)', '상세페이지 수량', '희망 일정']],
+    '/ux-blog/fgi-focus-group-interview-guide/': ['UX리서치', 'FGI 견적 문의', ['조사 목적', '인터뷰 대상자 조건', '결과 필요 시점']],
+    '/ux-blog/ui-ux-agency-ranking-selection-criteria/': ['UX기획/디자인', 'UX 프로젝트 견적 문의', ['서비스 개요와 진행 단계', '의뢰 범위', '일정과 예산 집행 방식']]
+  };
+  var CSS = '.spx-svc{margin:0 0 4px}.spx-svc .spx-l{display:block;font:700 13px/1.3 var(--sp-font,"Pretendard",sans-serif);color:#111;margin:0 0 8px}.spx-svc .spx-l small{font-weight:500;color:#7C828A;margin-left:4px}' +
+    '.spx-svc .spx-cs{display:flex;flex-wrap:wrap;gap:8px}.spx-svc button{appearance:none;border:0;cursor:pointer;height:34px;padding:0 14px;border-radius:999px;font:600 13px/1 var(--sp-font,"Pretendard",sans-serif);color:#4A4F55;background:#EEF1F4;box-shadow:-3px -3px 7px rgba(255,255,255,.95),3px 3px 7px rgba(26,31,36,.14)}' +
+    '.spx-svc button[aria-pressed="true"]{color:#fff;background:#111;box-shadow:inset 2px 2px 5px rgba(0,0,0,.4)}' +
+    '.spx-svc.dk .spx-l{color:#fff}.spx-svc.dk button{background:#26292D;color:#C9CDD2;box-shadow:none;border:1px solid #3A3E43}.spx-svc.dk button[aria-pressed="true"]{background:#fff;color:#111;border-color:#fff}';
+  function css() { if (document.getElementById('spx-css')) return; var s = document.createElement('style'); s.id = 'spx-css'; s.textContent = CSS; document.head.appendChild(s); }
+  function chips(id, dark, pre) {
+    var w = document.createElement('div'); w.className = 'spx-svc' + (dark ? ' dk' : ''); w.id = id;
+    w.innerHTML = '<span class="spx-l">문의 서비스<small>(복수 선택 가능)</small></span><div class="spx-cs" role="group" aria-label="문의 서비스">' +
+      SVC.map(function (s) { return '<button type="button" aria-pressed="' + (s === pre) + '">' + s + '</button>'; }).join('') + '</div>';
+    w.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); });
+    return w;
+  }
+  function picked(w) { return [].map.call(w.querySelectorAll('button[aria-pressed="true"]'), function (b) { return b.textContent; }); }
+  function tpl(items) { return items.map(function (t, i) { return (i + 1) + '. ' + t + ': '; }).join('\n'); }
+  function stamp(w, ta) {   /* 전송 직전: 고른 서비스를 문의내용 첫 줄에 붙임 */
+    var p = picked(w); if (!p.length || !ta) return;
+    var line = '[문의 서비스] ' + p.join(', ');
+    ta.value = line + '\n' + ta.value.replace(/^\[문의 서비스\][^\n]*\n?/, '');
+  }
+  var cur = PAGE[location.pathname] || null;
+  /* 1) 문의 창(spqInq) */
+  function enhanceModal() {
+    var box = document.getElementById('spqInq'); if (!box) return;
+    var ta = document.getElementById('spqMsg'), w = document.getElementById('spxInqSvc');
+    if (!w) { w = chips('spxInqSvc', false, cur ? cur[0] : ''); ta.closest('.spq-f').parentNode.insertBefore(w, ta.closest('.spq-f'));
+      document.getElementById('spqSend').addEventListener('click', function () { stamp(w, ta); }, true); }
+    if (cur) {
+      document.getElementById('spqInqH').textContent = cur[1];
+      if (!ta.value.trim()) ta.value = tpl(cur[2]);
+    }
+  }
+  var orig = null;
+  function wrap() {
+    if (typeof window.spOpenInquiry !== 'function' || window.spOpenInquiry.spx) return;
+    orig = window.spOpenInquiry;
+    window.spOpenInquiry = function () { var r = orig.apply(this, arguments); css(); try { enhanceModal(); } catch (e) {} return r; };
+    window.spOpenInquiry.spx = true;
+  }
+  /* 2) 문의하기 페이지 폼(projectInquiryForm) */
+  function enhanceContact() {
+    var f = document.getElementById('projectInquiryForm'), ta = document.getElementById('inqMessage');
+    if (!f || !ta || document.getElementById('spxCtSvc')) return;
+    css(); var w = chips('spxCtSvc', true, ''); var g = ta.closest('.sp-kf') || ta.parentNode; g.parentNode.insertBefore(w, g);
+    f.addEventListener('submit', function () { stamp(w, ta); }, true);
+  }
+  function init() { css(); wrap(); enhanceContact(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  window.addEventListener('load', wrap);
+})();
+/* 221: 문의하기 페이지 — 모바일에서 온라인 문의 폼을 연락처 카드보다 먼저, 폼 아래 카카오톡 상담 */
+(function () {
+  if (location.pathname !== '/contact/') return;
+  var s = document.createElement('style'); s.textContent = '@media(max-width:768px){html.sp-b .sp-kgrid{display:flex!important;flex-direction:column!important}html.sp-b .sp-kgrid .sp-kform{order:-1}}' +
+    'html.sp-b .sp-kform .spx-or{display:flex;align-items:center;gap:10px;margin:14px 0 10px;font:500 12px/1 var(--sp-font);color:#8A8F96}html.sp-b .sp-kform .spx-or:before,html.sp-b .sp-kform .spx-or:after{content:"";flex:1;height:1px;background:#3A3E43}' +
+    'html.sp-b .sp-kform .spx-kk{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:999px;border:1px solid #3A3E43;color:#fff!important;text-decoration:none!important;font:700 14px/1 var(--sp-font)}html.sp-b .sp-kform .spx-kk small{font:500 12px/1 var(--sp-font);color:#9CA1A8}';
+  document.head.appendChild(s);
+  function add() {
+    var f = document.getElementById('projectInquiryForm'); if (!f || document.querySelector('.spx-kk')) return;
+    f.insertAdjacentHTML('beforeend', '<div class="spx-or">또는</div><a class="spx-kk" href="https://open.kakao.com/o/sovRKoMi" target="_blank" rel="noopener noreferrer" data-spx="kakao"><svg viewBox="0 0 24 22" width="18" height="16" aria-hidden="true"><ellipse cx="12" cy="9.5" rx="11" ry="8.6" fill="currentColor"/><path d="M4.8 14.6 3 20.6l6.8-3.6z" fill="currentColor"/></svg>카카오톡 실시간 상담 <small>· 보통 10분 이내 답변</small></a>');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
+})();
