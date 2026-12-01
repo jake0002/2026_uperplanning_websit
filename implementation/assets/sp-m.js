@@ -347,6 +347,11 @@
     if (k === 'quote' && typeof window.spOpenInquiry === 'function') { e.preventDefault(); window.spOpenInquiry(); }
     if (k === 'lecture') { e.preventDefault(); if (typeof window.spOpenLecture === 'function') window.spOpenLecture(); else if (typeof window.spOpenInquiry === 'function') window.spOpenInquiry(); else location.href = '/contact/'; }   /* 218: AI-UX강의 = 강의 신청 창 */
   });
+  /* 220: 서비스 페이지 가이드 블록(.spg-list) 클릭 측정 — 이동은 그대로 */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.spg-list a[data-guide]'); if (!a) return;
+    track('guide_' + a.getAttribute('data-guide'), a.getAttribute('data-pos') || 'guide');
+  });
   /* 화면 폭이 768px 경계를 넘으면(회전·창 크기) 새로 그림 */
   try { MQ.addEventListener('change', function () { location.reload(); }); } catch (e) {}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
