@@ -339,6 +339,13 @@
     tocToggle();
     if (location.hash === '#category') { history.replaceState(null, '', location.pathname); openSheet('spmCat'); }
   }
+  /* 217: 상담 카드·견적 블록 버튼 — 클릭 측정(PC·모바일 공통), 견적 문의는 문의 창이 있으면 창으로 */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.spc-btn[data-cta]'); if (!a) return;
+    var k = a.getAttribute('data-cta'), pos = a.getAttribute('data-pos') || 'cta';
+    track(k === 'quote' ? 'cta_quote' : 'cta_kakao', pos);
+    if (k === 'quote' && typeof window.spOpenInquiry === 'function') { e.preventDefault(); window.spOpenInquiry(); }
+  });
   /* 화면 폭이 768px 경계를 넘으면(회전·창 크기) 새로 그림 */
   try { MQ.addEventListener('change', function () { location.reload(); }); } catch (e) {}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
