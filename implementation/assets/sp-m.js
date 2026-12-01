@@ -13,6 +13,8 @@
     '/ux-company/': '회사소개', '/contact/': '문의하기'
   };
   var isHome = rel === '/';
+  var isEn = rel === '/en/ux-research/';   /* 215: 영문 UX리서치 — 영어 앱바·탭바·뷰어·풋터 */
+  var MAIL = 'mailto:jake@superplanning.co.kr?subject=UX%20Research%20Inquiry';
   var isPost = /^\/ux-blog\/[^/]+\/$/.test(rel);   /* 213: 블로그 글 */
   var title = TITLES[rel] || (isPost ? 'UX블로그' : '');
   function u(p) { return BASE + p; }
@@ -54,6 +56,16 @@
   function appBar() {
     var h = document.createElement('header');
     h.id = 'spmApp'; h.setAttribute('aria-label', '모바일 상단 메뉴');
+    if (isEn) {
+      h.setAttribute('aria-label', 'Mobile top bar');
+      h.innerHTML = '<div class="spm-l"><a class="spm-logo" href="#top" aria-label="SUPERPLANNING — UX Research"><img src="/images/brand/superplanning-logo-m.png?v=86" alt="SUPERPLANNING" width="151" height="14"></a></div><div class="spm-r">' +
+        '<a class="spm-ib" href="' + MAIL + '" aria-label="Email us" data-t="email">' + ic('<rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/>', 19) + '</a>' +
+        '<a class="spm-ib" href="tel:+82-31-699-3298" aria-label="Call +82-31-699-3298" data-t="call">' + ic(I.phone, 19) + '</a></div>';
+      document.body.appendChild(h);
+      h.querySelector('.spm-logo').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      h.addEventListener('click', function (e) { var a = e.target.closest('[data-t]'); if (a) track(a.getAttribute('data-t'), 'm_appbar'); });
+      return;
+    }
     var left = isHome
       ? '<a class="spm-logo" href="' + u('/') + '" aria-label="슈퍼플래닝 홈"><img src="/images/brand/superplanning-logo-m.png?v=86" alt="슈퍼플래닝" width="151" height="14"></a>'
       : '<a class="spm-ib spm-back" href="' + u(isPost ? '/ux-blog/' : '/') + '" aria-label="뒤로가기">' + ic(I.back, 20) + '</a><span class="spm-ttl">' + esc(title) + '</span>';
@@ -69,13 +81,18 @@
   }
 
   /* ---------- 공통: 하단 탭바 ---------- */
-  var active = isHome ? 'home' : (rel === '/contact/' ? 'inq' : 'cat');
+  var active = (isHome || isEn) ? 'home' : (rel === '/contact/' ? 'inq' : 'cat');
   function tabBar() {
     var n = document.createElement('nav');
     n.id = 'spmTab'; n.setAttribute('aria-label', '하단 탭 메뉴');
     function t(k, href, icon, label) {
       return '<a href="' + href + '" data-k="' + k + '"' + (active === k ? ' class="is-on" aria-current="page"' : '') + '>' + ic(icon, 22) + '<span>' + label + '</span></a>';
     }
+    if (isEn) {
+      n.setAttribute('aria-label', 'Bottom tab menu');
+      n.innerHTML = t('home', '#top', I.home, 'Home') + t('pf', PDF, I.brief, 'Portfolio') +
+        t('inq', MAIL, I.chat, 'Contact') + t('ko', '/', I.globe, '한국어');
+    } else
     n.innerHTML = t('home', u('/'), I.home, '홈') + t('cat', u('/') + '#category', I.grid, '카테고리') +
       t('pf', PDF, I.brief, '포트폴리오') + t('inq', u('/contact/'), I.chat, '문의하기');
     document.body.appendChild(n);
@@ -86,7 +103,9 @@
       /* 210: 시트(카테고리·포트폴리오)가 열린 상태에서 다른 탭을 누르면 먼저 시트를 닫고 그 탭 동작을 실행(같은 탭을 다시 누르면 닫기만) */
       var was = openId;
       if (was) closeSheet();
-      if (k === 'home') { if (isHome) { e.preventDefault(); if (!was) window.scrollTo({ top: 0, behavior: 'smooth' }); } return; }
+      if (k === 'ko') return;
+      if (isEn && k === 'inq') return;   /* 215: 영문 = 메일 작성 */
+      if (k === 'home') { if (isHome || isEn) { e.preventDefault(); if (!was) window.scrollTo({ top: 0, behavior: 'smooth' }); } return; }
       if (k === 'cat') { e.preventDefault(); if (was !== 'spmCat') openSheet('spmCat'); return; }
       if (k === 'pf') { e.preventDefault(); if (was !== 'spmPf') openViewer(); return; }
       if (k === 'inq') {
@@ -151,16 +170,18 @@
   function buildViewer() {
     viewerBuilt = true;
     var pages = '';
-    for (var i = 1; i <= PAGES; i++) pages += '<figure class="spm-pg" data-n="' + i + '"><img src="/images/brochure/brochure-' + pad(i) + '.webp" alt="슈퍼플래닝 회사소개서 ' + i + '쪽" width="1200" height="675" loading="' + (i < 3 ? 'eager' : 'lazy') + '" decoding="async"></figure>';
+    var L = isEn ? { alt: 'SUPERPLANNING company profile, page ', altE: '', aria: 'Portfolio — SUPERPLANNING company profile', t: 'Portfolio', s: 'Company profile & portfolio (Korean)', dlA: 'Download PDF (32 pages, about 19MB)', dl: 'Download PDF', full: 'Full screen' }
+      : { alt: '슈퍼플래닝 회사소개서 ', altE: '쪽', aria: '포트폴리오 — 슈퍼플래닝 회사소개서', t: '포트폴리오', s: '슈퍼플래닝 회사소개서 및 포트폴리오', dlA: '회사소개서 PDF 다운로드 (32쪽, 약 19MB)', dl: 'PDF 다운로드', full: '전체 화면 보기' };
+    for (var i = 1; i <= PAGES; i++) pages += '<figure class="spm-pg" data-n="' + i + '"><img src="/images/brochure/brochure-' + pad(i) + '.webp" alt="' + L.alt + i + L.altE + '" width="1200" height="675" loading="' + (i < 3 ? 'eager' : 'lazy') + '" decoding="async"></figure>';
     var s = document.createElement('div');
-    s.id = 'spmPf'; s.className = 'spm-sheet spm-pf'; s.setAttribute('role', 'dialog'); s.setAttribute('aria-modal', 'true'); s.setAttribute('aria-label', '포트폴리오 — 슈퍼플래닝 회사소개서'); s.setAttribute('aria-hidden', 'true');
-    s.innerHTML = '<div class="spm-pf-hd"><button type="button" class="spm-ib spm-x" aria-label="닫기">' + ic(I.back, 20) + '</button>' +
-      '<div class="spm-pf-t"><b>포트폴리오</b><span>슈퍼플래닝 회사소개서 및 포트폴리오</span></div>' +
-      '<a class="spm-ib" href="' + PDF + '" download aria-label="회사소개서 PDF 다운로드 (32쪽, 약 19MB)" data-t="pdf_download">' + ic(I.dl, 18) + '</a></div>' +
+    s.id = 'spmPf'; s.className = 'spm-sheet spm-pf'; s.setAttribute('role', 'dialog'); s.setAttribute('aria-modal', 'true'); s.setAttribute('aria-label', L.aria); s.setAttribute('aria-hidden', 'true');
+    s.innerHTML = '<div class="spm-pf-hd"><button type="button" class="spm-ib spm-x" aria-label="' + (isEn ? 'Close' : '닫기') + '">' + ic(I.back, 20) + '</button>' +
+      '<div class="spm-pf-t"><b>' + L.t + '</b><span>' + L.s + '</span></div>' +
+      '<a class="spm-ib" href="' + PDF + '" download aria-label="' + L.dlA + '" data-t="pdf_download">' + ic(I.dl, 18) + '</a></div>' +
       '<div class="spm-pf-pg"><span class="spm-bar"><i></i></span><span class="spm-cnt">01 / ' + PAGES + '</span></div>' +
       '<div class="spm-pf-well"><div class="spm-pf-list">' + pages + '</div></div>' +
-      '<div class="spm-pf-act"><a href="' + PDF + '" download data-t="pdf_download">' + ic(I.dl, 16) + '<span>PDF 다운로드</span></a>' +
-      '<a href="' + PDF + '" target="_blank" rel="noopener" data-t="pdf_open">' + ic(I.ext, 16) + '<span>전체 화면 보기</span></a></div>';
+      '<div class="spm-pf-act"><a href="' + PDF + '" download data-t="pdf_download">' + ic(I.dl, 16) + '<span>' + L.dl + '</span></a>' +
+      '<a href="' + PDF + '" target="_blank" rel="noopener" data-t="pdf_open">' + ic(I.ext, 16) + '<span>' + L.full + '</span></a></div>';
     document.body.appendChild(s);
     s.querySelector('.spm-x').addEventListener('click', closeSheet);
     s.addEventListener('click', function (e) { var a = e.target.closest('[data-t]'); if (a) track(a.getAttribute('data-t'), 'm_pdf'); });
@@ -177,7 +198,10 @@
 
   /* ---------- 공통 풋터 ---------- */
   function footer() {
-    var sns = [['https://www.instagram.com/ux_superplanning/', I.insta, '인스타그램'], ['https://www.threads.com/@ux_superplanning', I.threads, '스레드'],
+    var sns = isEn ? [['https://www.instagram.com/ux_superplanning/', I.insta, 'Instagram'], ['https://www.threads.com/@ux_superplanning', I.threads, 'Threads'],
+      ['https://www.youtube.com/@TV-ve4hc', I.yt, 'YouTube'], ['https://www.linkedin.com/in/uxjake/', I.li, 'LinkedIn'],
+      ['https://blog.naver.com/ux_superplanning', I.book, 'Blog'], ['https://www.google.com/maps/place/%EC%8A%88%ED%8D%BC%ED%94%8C%EB%9E%98%EB%8B%9D/data=!3m1!4b1!4m6!3m5!1s0x357cb166ade634c1:0xf7537f3932633d61!8m2!3d37.563118!4d127.192932!16s%2Fg%2F11kmz0rppp', I.pin, 'Map']]
+    : [['https://www.instagram.com/ux_superplanning/', I.insta, '인스타그램'], ['https://www.threads.com/@ux_superplanning', I.threads, '스레드'],
       ['https://www.youtube.com/@TV-ve4hc', I.yt, '유튜브'], ['https://www.linkedin.com/in/uxjake/', I.li, '링크드인'],
       ['https://blog.naver.com/ux_superplanning', I.book, '블로그'], [u('/contact/') + '#location', I.pin, '오시는 길']];
     var f = document.createElement('div');
@@ -185,7 +209,8 @@
     f.innerHTML = '<div class="spm-sns">' + sns.map(function (x) {
       var ext = x[0].indexOf('http') === 0;
       return '<a href="' + x[0] + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' tabindex="-1"><i>' + ic(x[1], 20) + '</i><span>' + x[2] + '</span></a>';
-    }).join('') + '</div><p>슈퍼플래닝 (Superplanning) · 대표 김휘수<br>경기도 하남시 미사강변동로 72, SB비즈타워 1116호<br>T. 031-699-3298 · E. jake@superplanning.co.kr</p>' +
+    }).join('') + '</div>' + (isEn ? '<p>SUPERPLANNING · UX design agency<br>Hanam-si, Gyeonggi-do, Republic of Korea<br>T. +82-31-699-3298 · E. jake@superplanning.co.kr</p>'
+      : '<p>슈퍼플래닝 (Superplanning) · 대표 김휘수<br>경기도 하남시 미사강변동로 72, SB비즈타워 1116호<br>T. 031-699-3298 · E. jake@superplanning.co.kr</p>') +
       '<small>Copyright © 2019–2027 SUPERPLANNING. All rights reserved.</small>';
     document.body.appendChild(f);
   }
@@ -287,6 +312,22 @@
     });
   }
 
+
+  /* 216: 서브페이지 목차 버튼 — 뉴모피즘(왼쪽 목록 아이콘 · 글자 · 오른쪽 눌린 원 안 화살표). 동작은 기존과 동일(목록 열기/닫기) */
+  function tocToggle() {
+    document.querySelectorAll('.sp-toc-toggle').forEach(function (b) {
+      var base = b.textContent.replace(/[▾▴]/g, '').trim();
+      var closed = base, opened = /보기$/.test(base) ? base.replace(/보기$/, '닫기') : (base === 'Contents' ? 'Hide contents' : base);
+      b.removeAttribute('onclick');
+      b.innerHTML = '<i class="spm-toc-ic">' + ic('<path d="M9 6.5h10.5M9 12h10.5M9 17.5h10.5"/><circle cx="4.8" cy="6.5" r=".9" fill="currentColor"/><circle cx="4.8" cy="12" r=".9" fill="currentColor"/><circle cx="4.8" cy="17.5" r=".9" fill="currentColor"/>', 18) + '</i>' +
+        '<span class="spm-toc-l">' + esc(closed) + '</span><i class="spm-toc-ch">' + ic('<path d="M6.5 9.5 12 15l5.5-5.5"/>', 18) + '</i>';
+      b.addEventListener('click', function () {
+        var a = b.parentNode; a.classList.toggle('sp-toc-open');
+        var o = a.classList.contains('sp-toc-open');
+        b.setAttribute('aria-expanded', o); b.querySelector('.spm-toc-l').textContent = o ? opened : closed;
+      });
+    });
+  }
   /* ---------- 미리보기 안내 라벨: 모바일에선 3초 뒤 숨김 ---------- */
   function label() { var l = document.getElementById('spbPrev'); if (l) setTimeout(function () { l.style.opacity = '0'; }, 3000); }
 
@@ -294,7 +335,8 @@
     if (!MQ.matches) return;
     document.documentElement.classList.add('sp-m');
     if (isHome) homeView();
-    appBar(); tabBar(); catSheet(); footer(); label();
+    appBar(); tabBar(); if (!isEn) catSheet(); footer(); label();
+    tocToggle();
     if (location.hash === '#category') { history.replaceState(null, '', location.pathname); openSheet('spmCat'); }
   }
   /* 화면 폭이 768px 경계를 넘으면(회전·창 크기) 새로 그림 */
