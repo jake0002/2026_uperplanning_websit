@@ -199,10 +199,10 @@
   /* ---------- 공통 풋터 ---------- */
   function footer() {
     var sns = isEn ? [['https://www.instagram.com/ux_superplanning/', I.insta, 'Instagram'], ['https://www.threads.com/@ux_superplanning', I.threads, 'Threads'],
-      ['https://www.youtube.com/@TV-ve4hc', I.yt, 'YouTube'], ['https://www.linkedin.com/in/uxjake/', I.li, 'LinkedIn'],
+      ['https://www.youtube.com/@ux_superplanning', I.yt, 'YouTube'], ['https://www.linkedin.com/in/uxjake/', I.li, 'LinkedIn'],
       ['https://blog.naver.com/ux_superplanning', I.book, 'Blog'], ['https://www.google.com/maps/place/%EC%8A%88%ED%8D%BC%ED%94%8C%EB%9E%98%EB%8B%9D/data=!3m1!4b1!4m6!3m5!1s0x357cb166ade634c1:0xf7537f3932633d61!8m2!3d37.563118!4d127.192932!16s%2Fg%2F11kmz0rppp', I.pin, 'Map']]
     : [['https://www.instagram.com/ux_superplanning/', I.insta, '인스타그램'], ['https://www.threads.com/@ux_superplanning', I.threads, '스레드'],
-      ['https://www.youtube.com/@TV-ve4hc', I.yt, '유튜브'], ['https://www.linkedin.com/in/uxjake/', I.li, '링크드인'],
+      ['https://www.youtube.com/@ux_superplanning', I.yt, '유튜브'], ['https://www.linkedin.com/in/uxjake/', I.li, '링크드인'],
       ['https://blog.naver.com/ux_superplanning', I.book, '블로그'], [u('/contact/') + '#location', I.pin, '오시는 길']];
     var f = document.createElement('div');
     f.id = 'spmFoot'; f.setAttribute('aria-hidden', 'true');
