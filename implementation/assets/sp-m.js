@@ -8,7 +8,7 @@
   var path = location.pathname.replace(/index\.html$/, '');
   var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) || '/' : path;
   var TITLES = {
-    '/ux-research/': 'UX리서치', '/ux-writing/': 'UX라이팅', '/ux-design/': 'UX기획/디자인',
+    '/ux-research/': 'UX리서치', '/ux-consulting/': 'UX컨설팅/진단', '/ux-writing/': 'UX라이팅', '/ux-design/': 'UX기획/디자인',
     '/web-app-development/': '웹/앱개발', '/ux-academy/': 'AI-UX강의', '/ux-blog/': 'UX블로그',
     '/ux-company/': '회사소개', '/contact/': '문의하기'
   };
@@ -136,8 +136,8 @@
   /* ---------- 카테고리 ---------- */
   function catSheet() {
     var G = [
-      ['UX 서비스', [['/ux-research/', I.search, 'UX리서치', 'FGI·IDI·UT 사용자 조사'], ['/ux-writing/', I.pen, 'UX라이팅', '전환을 만드는 문구 설계'],
-        ['/ux-design/', I.layout, 'UX기획/디자인', '서비스기획부터 UI까지'], ['/web-app-development/', I.code, '웹/앱개발', '하이브리드 웹·네이티브 앱']]],
+      ['UX 서비스', [['/ux-research/', I.search, 'UX리서치', 'FGI·IDI·UT 사용자 조사'], ['/ux-consulting/', I.compass, 'UX컨설팅/진단', 'UX 전문가 진단·결과보고서'],
+        ['/ux-design/', I.layout, 'UX기획/디자인', '서비스기획부터 UI까지'], ['/web-app-development/', I.code, '웹/앱개발', '하이브리드 웹·네이티브 앱'], ['/ux-writing/', I.pen, 'UX라이팅', '전환을 만드는 문구 설계']]],   /* 231 */
       ['교육 · 인사이트', [['/ux-academy/', I.cap, 'AI-UX강의', '기업 출강·1:1 UX강의'], ['/ux-blog/', I.book, 'UX블로그', 'UX 인사이트·케이스 스터디']]]
     ];
     var html = '<div class="spm-sh-hd"><div><b>카테고리</b><span>필요한 서비스를 바로 찾아보세요.</span></div>' +
@@ -225,7 +225,7 @@
       ['/ux-writing/', I.pen, 'UX 라이팅', 1, '보이스앤톤과 UX라이팅 가이드라인으로<br>일관된 브랜드 언어 경험을 만듭니다.'],
       ['/ux-design/', I.layout, 'UX/UI 기획 및 디자인', 1, '사용자 인터뷰로 핵심 문제를 찾고<br>UI스토리보드·디자인시스템을 구축합니다.'],
       ['/web-app-development/', I.code, '웹 / 앱 개발', 0, '하이브리드 웹과 iOS/안드로이드<br>네이티브 앱을 개발합니다.'],
-      ['/ux-design/', I.compass, 'UX 컨설팅', 0, '비즈니스 목표에 맞춘 리뉴얼 전략과<br>UX 개선 로드맵을 도출합니다.'],
+      ['/ux-consulting/', I.compass, 'UX 컨설팅', 0, '비즈니스 목표에 맞춘 리뉴얼 전략과<br>UX 개선 로드맵을 도출합니다.'],
       ['/ux-academy/', I.cap, 'AI-UX 강의', 0, '생성형 AI 서비스기획부터 피그마·<br>바이브코딩까지 실무 UX교육을 진행합니다.']
     ];
     var CL = ['SK텔레콤', '현대자동차', '롯데그룹', 'LG유플러스', '비씨카드', 'CJ올리브네트웍스', 'KB국민은행', 'NH농협은행', '서민금융진흥원', '제일기획', 'IBK기업은행', '경기도일자리재단'];
@@ -238,7 +238,7 @@
     /* 히어로 — 큰 글자는 화면용(H1 은 기존 sr-only 그대로) */
     h += '<section class="spm-hero"><div class="spm-hero-c"><div class="spm-hero-top"><span class="spm-cmd">C:\\SUPERPLANNING&gt; <i>_</i></span><span class="spm-tag"><b></b>UX DESIGN AGENCY</span></div>' +
       '<p class="spm-h">UX디자인 에이전시,<br>슈퍼플래닝입니다.</p><p class="spm-lead">이탈은 줄이고, 전환은 높이는<br>사용자 경험을 설계합니다.</p><div class="spm-chips">' +
-      [['/ux-research/', 'UX리서치'], ['/ux-writing/', 'UX라이팅'], ['/ux-design/', 'UI/UX디자인'], ['/ux-design/', 'UX컨설팅'], ['/web-app-development/', '웹/앱 개발'], ['/ux-academy/', 'AI-UX강의']]
+      [['/ux-research/', 'UX리서치'], ['/ux-consulting/', 'UX컨설팅'], ['/ux-design/', 'UI/UX디자인'], ['/ux-writing/', 'UX라이팅'], ['/web-app-development/', '웹/앱 개발'], ['/ux-academy/', 'AI-UX강의']]
         .map(function (c) { return '<a href="' + u(c[0]) + '">' + c[1] + '</a>'; }).join('') + '</div></div>' +
       '<div class="spm-stats"><div><b data-cnt="2019">2019</b><span>설립</span></div><div><b data-cnt="100" data-suf="+">100+</b><span>누적 UX 프로젝트</span></div><div><b data-cnt="98" data-suf="%">98%</b><span>고객만족도</span></div></div></section>';
     h += sec('01', 'SERVICES', 'UX 전문 서비스', '<div class="spm-svc">' + SV.map(function (s) {
@@ -363,6 +363,7 @@
     '/ux-research/': ['UX리서치', 'UX리서치 견적 문의', ['조사 목적', '인터뷰 대상자 조건', '결과 필요 시점']],
     '/ux-design/': ['UX기획/디자인', 'UX기획/디자인 견적 문의', ['서비스 개요와 진행 단계', '의뢰 범위', '일정과 예산 집행 방식']],
     '/web-app-development/': ['웹/앱 개발', '웹/앱 개발 견적 문의', ['서비스 개요', '의뢰 범위', '오픈 목표 일정']],
+    '/ux-consulting/': ['UX컨설팅', 'UX컨설팅 견적 문의', ['진단할 서비스', '가장 큰 고민', '일정과 예산 집행 방식']],   /* 231 */
     '/ux-writing/': ['UX라이팅', 'UX라이팅 견적 문의', ['적용 서비스', '의뢰 범위', '적용 일정']],
     '/ux-blog/app-development-cost-by-type-timeline/': ['웹/앱 개발', '앱 개발 견적 문의', ['서비스 개요', '의뢰 범위', '오픈 목표 일정']],
     '/ux-blog/product-detail-page-html-conversion-seo/': ['퍼블리싱·HTML 변환', 'HTML 변환 견적 문의', ['적용 몰(오픈마켓·자사몰 등)', '상세페이지 수량', '희망 일정']],

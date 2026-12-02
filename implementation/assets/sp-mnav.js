@@ -3,8 +3,8 @@
   if (window.__spMnav) return; window.__spMnav = true;
   var KAKAO = 'https://open.kakao.com/o/sovRKoMi';
   var TABS = [
-    ['/', '홈'], ['/ux-research/', 'UX리서치'], ['/ux-writing/', 'UX라이팅'], ['/ux-design/', 'UX디자인'],
-    ['/web-app-development/', '웹/앱개발'], ['/ux-academy/', 'AI-UX강의'], ['/ux-blog/', 'UX블로그'],
+    ['/', '홈'], ['/ux-research/', 'UX리서치'], ['/ux-consulting/', 'UX컨설팅'], ['/ux-design/', 'UX디자인'],
+    ['/web-app-development/', '웹/앱개발'], ['/ux-writing/', 'UX라이팅'], ['/ux-academy/', 'AI-UX강의'], ['/ux-blog/', 'UX블로그'],
     ['/ux-company/', '회사소개'], ['/contact/', '문의하기']
   ];
   var path = location.pathname.replace(/index\.html$/, '');
@@ -41,7 +41,7 @@
     sheet.setAttribute('aria-label', '전체보기');
     sheet.innerHTML =
       '<div class="spm-st">전체보기</div><div class="spm-sb">' +
-      '<h4>UX 서비스</h4><div class="spm-g">' + link('/ux-research/', 'UX리서치') + link('/ux-writing/', 'UX라이팅') + link('/ux-design/', 'UX기획/디자인') + link('/web-app-development/', '웹/앱개발') + '</div>' +
+      '<h4>UX 서비스</h4><div class="spm-g">' + link('/ux-research/', 'UX리서치') + link('/ux-consulting/', 'UX컨설팅/진단') + link('/ux-design/', 'UX기획/디자인') + link('/web-app-development/', '웹/앱개발') + link('/ux-writing/', 'UX라이팅') + '</div>' +
       '<h4>교육·인사이트</h4><div class="spm-g">' + link('/ux-academy/', 'AI-UX강의') + link('/ux-blog/', 'UX블로그') + '</div>' +
       '<h4>슈퍼플래닝</h4><div class="spm-g spm-g3">' + link('/ux-company/', '회사소개') + '<a href="/ux-company/#brochure" data-spm="pf">포트폴리오</a>' + link('/contact/', '문의하기') + '</div>' +
       '<div class="spm-cta"><a class="k" href="' + KAKAO + '" target="_blank" rel="noopener" data-spm="kakao">카카오톡 상담하기</a><a class="i" href="/contact/" data-spm="inq">프로젝트 문의하기</a></div></div>';
