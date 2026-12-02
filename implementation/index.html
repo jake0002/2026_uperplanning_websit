@@ -1233,8 +1233,8 @@
   html.sp-b:not(#sp180) #inquirySuccessModal #spSrcStep2 .w95-btn,html.sp-b:not(#sp180) #inquirySuccessModal #spSrcStep3 .w95-btn{background:#111 !important;color:#fff !important;padding:0 48px !important;min-width:160px;box-shadow:5px 5px 12px rgba(26,31,36,.25) !important;}
   @media (max-width:600px){html.sp-b:not(#sp180) #inquirySuccessModal #spSrcStep1,html.sp-b:not(#sp180) #inquirySuccessModal #spSrcStep2,html.sp-b:not(#sp180) #inquirySuccessModal #spSrcStep3{padding:22px 18px 24px !important;}html.sp-b:not(#sp180) #inquirySuccessModal .sp-src-opt{white-space:normal;}html.sp-b:not(#sp180) #inquirySuccessModal .sp-src-btns .sp-src-b2{flex-basis:110px;}}
   </style>
-  <link rel="stylesheet" href="/assets/sp-m.css?v=227">
-  <script src="/assets/sp-m.js?v=227" defer></script>
+  <link rel="stylesheet" href="/assets/sp-m.css?v=228">
+  <script src="/assets/sp-m.js?v=228" defer></script>
 </head>
 <body data-theme="light" data-density="comfortable">
 <!-- Google Tag Manager (noscript) -->
@@ -1619,7 +1619,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       'about': { w: 560, h: 705, title: '슈퍼플래닝' },
       'clients': { w: 848, h: 440, title: '주요 고객사' },
       'careers': { w: 580, h: 400, title: '인재 채용' },
-      'intro-video': { w: 760, h: 540, title: '슈퍼플래닝 소개영상' },
+      'intro-video': { w: 680, h: 520, title: '슈퍼플래닝 유튜브' },
       'brochure': { w: 1000, h: 780, title: '포트폴리오 보기' },
       'instagram': { w: 720, h: 800, title: '인스타그램' },
       'threads': { w: 600, h: 460, title: '스레드' },
@@ -1977,17 +1977,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         `;
       } else if (key === 'intro-video') {
         return `
-          <div class="sp-pop sp-pop-media">
+          <div class="sp-pop sp-pop-media spyt-mount">
             <div class="sp-pop-bar">
-              <span class="sp-pop-addr">https://youtu.be/dHwu6Zdt1Pw</span>
-              <a href="https://youtu.be/dHwu6Zdt1Pw" target="_blank" rel="noopener noreferrer" class="w95-btn sp-pop-btn">유튜브에서 크게 보기<i class="sp-arw" aria-hidden="true"></i></a>
+              <span class="sp-pop-addr">youtube.com/@ux_superplanning</span>
+              <a href="https://www.youtube.com/@ux_superplanning" target="_blank" rel="noopener noreferrer" class="w95-btn sp-pop-btn">유튜브 채널 보기<i class="sp-arw" aria-hidden="true"></i></a>
             </div>
-            <iframe class="sp-pop-frame sp-pop-video"
-              src="https://www.youtube-nocookie.com/embed/dHwu6Zdt1Pw?autoplay=1&mute=1&controls=1"
-              title="슈퍼플래닝 소개영상"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
           </div>
         `;
       } else if (key === 'brochure') {
@@ -2893,7 +2887,7 @@ window.spQB = function (btn, pos) {
 };
 </script>
 <script src="/assets/sp-inquiry-b.js?v=200" defer></script>
-<script src="/assets/sp-mnav.js?v=227" defer></script>
+<script src="/assets/sp-mnav.js?v=228" defer></script>
 <script src="/assets/sp-live.js?v=178" defer></script>
 </body>
 </html>

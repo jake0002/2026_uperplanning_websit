@@ -431,3 +431,111 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
 })();
+/* 228(사용자 12-02): 유튜브 창 — 5년 전 소개영상 1편 자동재생 대신 최신 쇼츠 4개 목록.
+   PC 메인 = 바탕화면 창 본문, PC 서브페이지 = 같은 모양 팝업, 모바일(한국어) = 풋터 '유튜브' → 아래에서 올라오는 창(옆으로 넘김).
+   목록 = /assets/yt-shorts.json(최신순, 앞 4개만 표시) — 새 쇼츠는 이 파일만 바꾸면 됨. 읽기 실패 시 아래 FB 사용. 카드 = 유튜브 쇼츠 새 창. */
+(function () {
+  var de = document.documentElement;
+  if (window.__spyt) return; window.__spyt = 1;
+  var CH = 'https://www.youtube.com/@ux_superplanning', SRC = '/assets/yt-shorts.json', N = 4, TITLE = '슈퍼플래닝 유튜브';
+  var ARW = '<i class="sp-arw" aria-hidden="true"></i>';
+  var FB = [['MPN7UXvVIxQ', 'UX리서치 비용, 얼마일까요? 사용자 인터뷰·FGI 견적서 4가지 항목'], ['911io0AvteA', 'AI로 MVP 만들었는데 왜 아무도 안 쓸까? 스타트업 앱 UX 문제 3가지'],
+    ['toBWLjX2Tpg', 'PPT 애니메이션, 아직도 직접 넣으세요? Claude(클로드)로 HTML 발표자료 만드는 3단계'], ['IvvwasN6ySs', '앱 화면설계서 디스크립션, 아직도 손으로 쓰세요? 피그마×클로드 자동 작성 3단계']]
+    .map(function (x) { return { id: x[0], title: x[1] }; });
+  var list = null;
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function load(cb) {
+    if (list) return cb(list);
+    try {
+      fetch(SRC, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        var a = d && d.items && d.items.filter(function (v) { return v && /^[\w-]{11}$/.test(v.id) && v.title; });
+        list = a && a.length ? a : FB; cb(list);
+      }).catch(function () { list = FB; cb(list); });
+    } catch (e) { list = FB; cb(list); }
+  }
+  function cards(a, pos) {
+    return a.slice(0, N).map(function (v, i) {
+      return '<a class="spyt-card" href="https://www.youtube.com/shorts/' + v.id + '" target="_blank" rel="noopener noreferrer" data-spyt="' + pos + '_' + (i + 1) + '">' +
+        '<span class="spyt-th"><img src="https://i.ytimg.com/vi/' + v.id + '/oar2.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth<=120&&this.src.indexOf(\'oar2\')>0)this.src=this.src.replace(\'oar2.jpg\',\'frame0.jpg\')">' +
+        (i === 0 ? '<span class="spyt-new"><i></i>NEW</span>' : '') + '<span class="spyt-play" aria-hidden="true"></span></span>' +
+        '<span class="spyt-t">' + esc(v.title) + '</span></a>';
+    }).join('');
+  }
+  var HEAD = '<div class="spyt-head"><p class="spyt-k">LATEST SHORTS</p><p class="spyt-h">현업 UX 실무 노하우를 짧고 쉽게</p>' +
+    '<p class="spyt-s">UX디자인 에이전시 슈퍼플래닝 공식 유튜브 채널</p></div>';
+  function pcBody(a) {
+    return '<div class="sp-pop sp-pop-media spyt"><div class="sp-pop-bar"><span class="sp-pop-addr">youtube.com/@ux_superplanning</span>' +
+      '<a href="' + CH + '" target="_blank" rel="noopener noreferrer" class="w95-btn sp-pop-btn" data-spyt="channel_pc">유튜브 채널 보기' + ARW + '</a></div>' +
+      HEAD + '<div class="spyt-grid">' + cards(a, 'pc') + '</div></div>';
+  }
+  function fill(box, pos) {
+    var g = box.querySelector('.spyt-grid, .spyt-row'); if (!g) return;
+    load(function (a) { g.innerHTML = cards(a, pos); });
+  }
+  function track(btn, pos) { try { if (typeof window.spQB === 'function') window.spQB(btn, pos); } catch (e) {} }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-spyt]'); if (!a) return;
+    var v = a.getAttribute('data-spyt'), i = v.lastIndexOf('_');
+    track(v.indexOf('channel') === 0 ? 'yt_channel' : 'yt_short', v.indexOf('channel') === 0 ? v.slice(8) : v);
+  }, true);
+  /* PC 메인: 바탕화면 창 본문 교체 */
+  function pcHome(r) {
+    var w = document.querySelector('.win[data-key="intro-video"]'); if (!w) return r;
+    var t = w.querySelector('.t-text'); if (t) t.textContent = TITLE;
+    var b = w.querySelector('.w-body');
+    if (b && !b.querySelector('.spyt')) { b.innerHTML = pcBody(list || FB); fill(b, 'pc'); }
+    w.style.height = 'auto';
+    return r;
+  }
+  /* PC 서브페이지: 메인 창과 같은 모양 팝업 */
+  var CSS = '#spytOv{position:fixed;inset:0;z-index:9999999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(17,17,17,.45)}' +
+    '#spytOv .win{position:relative;display:flex;flex-direction:column;width:680px;max-width:calc((100vw - 32px) / var(--k,1));max-height:calc((100vh - 32px) / var(--k,1));zoom:var(--k,1)}' +
+    '#spytOv .w-title{display:flex;align-items:center;justify-content:space-between;flex:none}#spytOv .t-actions{display:flex}' +
+    '#spytOv .w-body{flex:1;min-height:0;overflow:hidden;padding:18px 20px 20px !important}';
+  function closeOv() { var o = document.getElementById('spytOv'); if (o) o.remove(); document.removeEventListener('keydown', escK); }
+  function escK(e) { if (e.key === 'Escape') { closeOv(); closeSheet(); } }
+  function pcPop() {
+    if (!document.getElementById('spytCss')) { var st = document.createElement('style'); st.id = 'spytCss'; st.textContent = CSS; document.head.appendChild(st); }
+    if (typeof window.closeSubpageWindow === 'function') try { window.closeSubpageWindow(); } catch (e) {}
+    if (typeof window.closeStart === 'function') try { window.closeStart(); } catch (e) {}
+    closeOv();
+    var ov = document.createElement('div'); ov.id = 'spytOv';
+    ov.innerHTML = '<div class="win" role="dialog" aria-modal="true" aria-label="' + TITLE + '" data-key="intro-video"><div class="w-title"><span class="t-text">' + TITLE + '</span>' +
+      '<div class="t-actions"><button type="button" class="w95-btn t-btn" title="닫기" data-x="1">✕</button></div></div><div class="w-body">' + pcBody(list || FB) + '</div></div>';
+    ov.addEventListener('click', function (e) { if (e.target === ov || (e.target.closest && e.target.closest('[data-x]'))) closeOv(); });
+    document.body.appendChild(ov); document.addEventListener('keydown', escK); fill(ov, 'pc');
+    var c = ov.querySelector('[data-x]'); if (c) try { c.focus(); } catch (e) {}
+  }
+  /* 모바일: 아래에서 올라오는 창 */
+  function closeSheet() { var o = document.getElementById('spytSheet'); if (o) { o.remove(); de.classList.remove('spyt-lock'); } }
+  function sheet() {
+    closeSheet();
+    var o = document.createElement('div'); o.id = 'spytSheet';
+    o.innerHTML = '<div class="spyt-sh" role="dialog" aria-modal="true" aria-label="' + TITLE + '"><span class="spyt-grab" aria-hidden="true"></span>' +
+      '<div class="spyt-top">' + HEAD + '<button type="button" class="spyt-x" aria-label="닫기" data-x="1"></button></div>' +
+      '<div class="spyt-row">' + cards(list || FB, 'mobile') + '</div>' +
+      '<a class="spyt-go" href="' + CH + '" target="_blank" rel="noopener noreferrer" data-spyt="channel_mobile">유튜브 채널 보기' + ARW.replace('sp-arw', 'sp-arw w') + '</a></div>';
+    o.addEventListener('click', function (e) { if (e.target === o || (e.target.closest && e.target.closest('[data-x]'))) closeSheet(); });
+    document.body.appendChild(o); de.classList.add('spyt-lock'); document.addEventListener('keydown', escK); fill(o, 'mobile');
+  }
+  function hook() {
+    var orig = window.openWindow;
+    var w = function (key) {
+      if (key === 'intro-video') {
+        if (window.innerWidth <= 768) { sheet(); return; }
+        if (de.classList.contains('sp-b-home') && typeof orig === 'function') return pcHome(orig.apply(this, arguments));
+        pcPop(); return;
+      }
+      if (typeof orig === 'function') return orig.apply(this, arguments);
+    };
+    window.openWindow = w;
+    /* 모바일 풋터 '유튜브'(한국어 페이지) */
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('#spmFoot a[href="' + CH + '"]');
+      if (!a || de.lang === 'en' || /^\/en\//.test(location.pathname)) return;
+      e.preventDefault(); track('yt_open', 'mobile_footer'); sheet();
+    });
+    load(function () {});
+  }
+  hook();
+})();
