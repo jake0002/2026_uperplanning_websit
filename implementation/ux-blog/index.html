@@ -1435,11 +1435,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="sp-toc-cap" aria-hidden="true">UX 블로그</p>
           <button type="button" class="sp-toc-toggle" aria-expanded="false" onclick="var a=this.parentNode; a.classList.toggle('sp-toc-open'); var o=a.classList.contains('sp-toc-open'); this.setAttribute('aria-expanded', o); this.textContent = o ? '카테고리 닫기 ▴' : '카테고리 보기 ▾';">카테고리 보기 ▾</button>
           <ul class="tree-list toc" id="categoryNav">
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">28</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">29</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="bookmark"><span class="doc-icon">📄</span> <span>★ 즐겨찾기 보기</span> <span class="badge-count" id="countFav">0</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="케이스 스터디"><span class="doc-icon">📄</span> <span>1. 케이스 스터디</span> <span class="badge-count">3</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX컨설팅"><span class="doc-icon">📄</span> <span>2. UX컨설팅</span> <span class="badge-count">6</span></a></li>
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX리서치"><span class="doc-icon">📄</span> <span>3. UX리서치</span> <span class="badge-count">7</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX리서치"><span class="doc-icon">📄</span> <span>3. UX리서치</span> <span class="badge-count">8</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX기획"><span class="doc-icon">📄</span> <span>4. UX기획</span> <span class="badge-count">3</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX라이팅"><span class="doc-icon">📄</span> <span>5. UX라이팅</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UI디자인"><span class="doc-icon">📄</span> <span>6. UI디자인</span> <span class="badge-count">1</span></a></li>
@@ -1466,7 +1466,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="postit-grid" id="postitGrid">
           <noscript>
           <h2 style="margin:8px 0 6px 0; font-size:16px; font-weight:800;">UX블로그 — 주요 글 목록 (SSR fallback)</h2>
-          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 28건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
+          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 29건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
           </noscript>
 
             <article class="postit-card" data-id="1">
@@ -2113,6 +2113,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
             </article>
 
+            <article class="postit-card" data-id="43">
+              <div class="postit-top-band">
+                <span class="category-badge">UX리서치</span>
+                <div class="card-actions">
+                  <button class="icon-action-btn" onclick="toggleBookmark(event, 43);" title="즐겨찾기 추가/제거">☆</button>
+                  <button class="icon-action-btn" onclick="sharePost(event, 43);" title="아티클 링크 공유하기">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                    <span style="font-size:11px; font-weight:800;">공유</span>
+                  </button>
+                </div>
+              </div>
+              <div class="postit-body" onclick="if (!event.target.closest('.icon-action-btn') && !event.target.closest('.tag-pill')) location.href='/ux-blog/online-survey-respondent-recruiting-agency/';" style="cursor:pointer;">
+                <h3 class="postit-title"><a href="/ux-blog/online-survey-respondent-recruiting-agency/" style="color:inherit; text-decoration:none;">온라인 설문조사 응답자 모집 대행: 구글폼 설문, 응답자만 따로 맡기는 법</a></h3>
+                <p class="postit-excerpt"><a href="/ux-blog/online-survey-respondent-recruiting-agency/" style="color:inherit; text-decoration:none;">구글폼으로 설문은 만들었는데 응답할 사람이 없다면 응답자 모집만 따로 맡길 수 있습니다. 직군별 설문 대상자 섭외, 응답 품질 관리, 진행 순서와 함께 온라인 설문조사와 대면 인터뷰의 차이, 대면 인터뷰를 권장하는 이유를 정리했습니다.</a></p>
+                <div class="postit-tags">
+                  <span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#UX리서치');" style="cursor:pointer;" title="#UX리서치 태그 포스팅 모아보기">#UX리서치</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#온라인설문조사');" style="cursor:pointer;" title="#온라인설문조사 태그 포스팅 모아보기">#온라인설문조사</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#응답자모집');" style="cursor:pointer;" title="#응답자모집 태그 포스팅 모아보기">#응답자모집</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#설문대상자섭외');" style="cursor:pointer;" title="#설문대상자섭외 태그 포스팅 모아보기">#설문대상자섭외</span>
+                </div>
+                <div class="postit-footer">
+                  <a href="/ux-blog/online-survey-respondent-recruiting-agency/" class="read-time-btn" style="text-decoration:none;"><span>60초 만에 읽기</span><i class="sp-arr" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </article>
+
             <!-- Cards populated dynamically via JavaScript -->
           </div>
         
@@ -2517,6 +2540,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>외국인 사용자가 국내 앱에서 떠나는 지점은 대부분 가입·본인인증·결제 단계입니다. 국내 휴대폰 번호 없는 가입, 이름·주소 입력, 해외 카드 결제, 번역 누락까지 10가지 점검표와 전문가 진단·외국인 사용자 테스트 진행 방법을 정리했습니다.</p>
           <blockquote>외국인 사용자가 국내 앱에서 떠나는 지점은 대부분 화면 디자인이 아니라 가입·본인인증·결제 단계입니다.</blockquote>
         `
+      },
+      {
+        id: 43,
+        category: "UX리서치",
+        title: "온라인 설문조사 응답자 모집 대행: 구글폼 설문, 응답자만 따로 맡기는 법",
+        excerpt: "구글폼으로 설문은 만들었는데 응답할 사람이 없다면 응답자 모집만 따로 맡길 수 있습니다. 직군별 설문 대상자 섭외, 응답 품질 관리, 진행 순서와 함께 온라인 설문조사와 대면 인터뷰의 차이, 대면 인터뷰를 권장하는 이유를 정리했습니다.",
+        readTime: 60,
+        tags: ["#UX리서치", "#온라인설문조사", "#응답자모집", "#설문대상자섭외"],
+        content: `
+          <h3>온라인 설문조사 응답자 모집 대행: 구글폼 설문, 응답자만 따로 맡기는 법</h3>
+          <p>구글폼으로 설문은 만들었는데 응답할 사람이 없다면 응답자 모집만 따로 맡길 수 있습니다. 직군별 설문 대상자 섭외, 응답 품질 관리, 진행 순서와 함께 온라인 설문조사와 대면 인터뷰의 차이, 대면 인터뷰를 권장하는 이유를 정리했습니다.</p>
+          <blockquote>구글폼으로 설문은 완성했는데 응답할 사람을 찾기 어렵다면, 응답자 모집만 전문 에이전시에 따로 맡기실 수 있습니다.</blockquote>
+        `
       }
     ];
 
@@ -2683,7 +2719,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       39: "fgi-agency-selection-quote-checklist",
       40: "startup-service-planning-ux-ui-design-agency-ai-mvp",
       41: "product-detail-page-seo-checklist",
-      42: "foreign-user-app-ux-checklist"
+      42: "foreign-user-app-ux-checklist",
+      43: "online-survey-respondent-recruiting-agency"
     };
     function postUrl(id) {
       return SLUG_MAP[id] ? "/ux-blog/" + SLUG_MAP[id] + "/" : "/ux-blog/post-" + id + "/";

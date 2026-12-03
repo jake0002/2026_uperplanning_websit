@@ -6,12 +6,28 @@
     <atom:link href="https://www.superplanning.co.kr/ux-blog/rss.xml" rel="self" type="application/rss+xml"/>
     <description>UX디자인 에이전시 슈퍼플래닝이 UX리서치·UX컨설팅·UX기획·UX라이팅·UI디자인·웹/앱 개발 실무 기준과 프로젝트 사례를 정리하는 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0900</lastBuildDate>
     <image>
       <url>https://www.superplanning.co.kr/og-thumbnail.png</url>
       <title>슈퍼플래닝 UX블로그</title>
       <link>https://www.superplanning.co.kr/ux-blog/</link>
     </image>
+    <item>
+      <title>온라인 설문조사 응답자 모집 대행: 구글폼 설문, 응답자만 따로 맡기는 법</title>
+      <link>https://www.superplanning.co.kr/ux-blog/online-survey-respondent-recruiting-agency/</link>
+      <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/online-survey-respondent-recruiting-agency/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0900</pubDate>
+      <category>UX리서치</category>
+      <dc:creator>슈퍼플래닝 사용자경험 연구소</dc:creator>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/online-survey/online-survey-respondent-recruiting-agency-og.png" alt="온라인 설문조사 응답자 모집 대행: 구글폼 설문, 응답자만 따로 맡기는 법"></p><p>구글폼으로 설문은 만들었는데 응답할 사람이 없다면 응답자 모집만 따로 맡길 수 있습니다. 직군별 설문 대상자 섭외, 응답 품질 관리, 진행 순서와 함께 온라인 설문조사와 대면 인터뷰의 차이, 대면 인터뷰를 권장하는 이유를 정리했습니다.</p><h2>온라인 설문조사 응답자 모집, 따로 맡길 수 있나요?</h2>
+      <p><strong>구글폼으로 설문은 완성했는데 응답할 사람을 찾기 어렵다면, 응답자 모집만 전문 에이전시에 따로 맡기실 수 있습니다.</strong><br>슈퍼플래닝 사용자경험 연구소는 준비하신 온라인 설문의 응답자를 조건에 맞게 섭외하고,<br>필요하면 문항 검토부터 결과 정리, 인터뷰 연결까지 함께 진행합니다.</p>
+      <ul>
+        <li><strong>응답자 모집 대행</strong> — 구글폼·네이버폼 등 준비하신 설문으로 응답자 섭외, 응답자 자격 확인(스크리닝), 응답자 사례비 지급</li>
+        <li><strong>설문 설계 + 모집</strong> — UX 관점 문항 검토(문항 수·응답 시간·유도 질문), 사전 선별 문항 설계, 응답자 모집</li>
+        <li><strong>결과 정리</strong> — 응답 데이터 정리, 핵심 인사이트 요약 보고서</li>
+        <li><strong>설문 → 인터뷰 연결</strong> — 설문 응답자 중 일부를 1:1 심층 인터뷰(IDI)로 이어 응답의 이유까지 확인</li>
+      </ul><p><a href="https://www.superplanning.co.kr/ux-blog/online-survey-respondent-recruiting-agency/">전체 글 읽기</a></p>]]></description>
+    </item>
     <item>
       <title>외국인 사용자 앱 UX 체크리스트: 가입·본인인증·결제에서 막히는 지점과 개선 방법</title>
       <link>https://www.superplanning.co.kr/ux-blog/foreign-user-app-ux-checklist/</link>
