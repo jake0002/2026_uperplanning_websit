@@ -1069,6 +1069,7 @@
   <script src="/assets/sp-b.js?v=194" defer></script>
   <script>(function(){var d=document.documentElement,W=window.innerWidth,k=W<=768?1:Math.max(0.6,Math.min(0.82,W/1920*0.82)),x=W<=768?0:Math.max(0,(W-1920*k)/2);d.style.setProperty('--k',k);d.style.setProperty('--x0v',(x/k)+'px');})();</script><!-- 86: 모바일 상단 헤더·메뉴 탭 -->
   <style id="sp193-gnbprog">html.sp-b .gnb-progress-track{width:auto !important;}</style>
+<style id="sp238-gnbsub">html.sp-b #gnb .gnb-sub{position:absolute;left:0;top:100%;margin-top:10px;width:240px;padding:12px;border-radius:18px;background:var(--sp-surface,#EEF1F4);box-shadow:var(--sp-raised-m,-10px -10px 20px rgba(255,255,255,.90),10px 10px 20px rgba(26,31,36,.13));display:flex;flex-direction:column;gap:4px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility 0s linear .18s;z-index:100000;}html.sp-b #gnb .gnb-sub::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px;}html.sp-b #gnb .gnb-has-sub:hover .gnb-sub,html.sp-b #gnb .gnb-has-sub:focus-within .gnb-sub{opacity:1;visibility:visible;transform:translateY(0);transition:opacity .18s ease,transform .18s ease;}html.sp-b #gnb .gnb-sub-link{display:flex;align-items:center;gap:6px;padding:12px 16px;border-radius:12px;font-family:var(--sp-font,Pretendard,sans-serif);font-size:14.5px;font-weight:700;line-height:1.38;letter-spacing:-.2px;color:var(--sp-text,#111111);text-decoration:none;transition:background .15s ease;}html.sp-b #gnb .gnb-sub-link:hover{background:rgba(255,255,255,.55);}html.sp-b #gnb .gnb-sub-link.active{background:var(--sp-inset,#E4E7EB);box-shadow:var(--sp-inset-m,inset 4px 4px 8px rgba(26,31,36,.14),inset -4px -4px 8px rgba(255,255,255,.90));}html.sp-b #gnb .gnb-sub-dot{width:6px;height:6px;border-radius:50%;background:var(--sp-red,#D6342C);flex:0 0 6px;}</style>
   <link rel="stylesheet" href="/assets/sp-m.css?v=231">
   <script src="/assets/sp-m.js?v=231" defer></script>
 </head>
@@ -1087,8 +1088,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div id="gnb">
     <a class="sp-logo" href="/" aria-label="슈퍼플래닝 홈"><img src="/images/brand/superplanning-logo-m.png" alt="슈퍼플래닝" width="151" height="14"></a>
     <ul class="gnb-menu">
-      <li class="gnb-item">
+      <li class="gnb-item gnb-has-sub">
         <a class="gnb-link" href="/ux-research/"><span>UX리서치</span></a>
+        <div class="gnb-sub" aria-label="UX리서치 하위 메뉴">
+          <a class="gnb-sub-link" href="/ux-research/"><span>FGI·인터뷰 진행</span></a>
+          <a class="gnb-sub-link" href="/ux-research/recruiting/"><span>인터뷰 대상자 섭외</span><i class="gnb-sub-dot" aria-hidden="true"></i></a>
+        </div>
       </li>
       <li class="gnb-item">
         <a class="gnb-link" href="/ux-consulting/"><span>UX컨설팅/진단</span></a>
