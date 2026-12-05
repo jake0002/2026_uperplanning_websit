@@ -8,7 +8,7 @@
   var path = location.pathname.replace(/index\.html$/, '');
   var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) || '/' : path;
   var TITLES = {
-    '/ux-research/': 'UX리서치', '/ux-consulting/': 'UX컨설팅/진단', '/ux-writing/': 'UX라이팅', '/ux-design/': 'UX기획/디자인',
+    '/ux-research/': 'UX리서치', '/ux-research/recruiting/': '인터뷰 대상자 섭외', '/ux-consulting/': 'UX컨설팅/진단', '/ux-writing/': 'UX라이팅', '/ux-design/': 'UX기획/디자인',
     '/web-app-development/': '웹/앱개발', '/ux-academy/': 'AI-UX강의', '/ux-blog/': 'UX블로그',
     '/ux-company/': '회사소개', '/contact/': '문의하기'
   };
@@ -361,6 +361,7 @@
   var SVC = ['UX리서치', 'UX컨설팅', 'UX기획/디자인', 'UX라이팅', '웹/앱 개발', '퍼블리싱·HTML 변환', '기타'];
   var PAGE = {
     '/ux-research/': ['UX리서치', 'UX리서치 견적 문의', ['조사 목적', '인터뷰 대상자 조건', '결과 필요 시점']],
+    '/ux-research/recruiting/': ['UX리서치', '대상자 섭외 견적 문의', ['섭외 대상과 인원', '조사 방식과 일정', '진행 범위(섭외만·사례비 지급 포함 등)']],   /* 237 */
     '/ux-design/': ['UX기획/디자인', 'UX기획/디자인 견적 문의', ['서비스 개요와 진행 단계', '의뢰 범위', '일정과 예산 집행 방식']],
     '/web-app-development/': ['웹/앱 개발', '웹/앱 개발 견적 문의', ['서비스 개요', '의뢰 범위', '오픈 목표 일정']],
     '/ux-consulting/': ['UX컨설팅', 'UX컨설팅 견적 문의', ['진단할 서비스', '가장 큰 고민', '일정과 예산 집행 방식']],   /* 231 */
