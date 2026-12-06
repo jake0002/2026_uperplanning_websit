@@ -6,12 +6,29 @@
     <atom:link href="https://www.superplanning.co.kr/ux-blog/rss.xml" rel="self" type="application/rss+xml"/>
     <description>UX디자인 에이전시 슈퍼플래닝이 UX리서치·UX컨설팅·UX기획·UX라이팅·UI디자인·웹/앱 개발 실무 기준과 프로젝트 사례를 정리하는 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0900</lastBuildDate>
     <image>
       <url>https://www.superplanning.co.kr/og-thumbnail.png</url>
       <title>슈퍼플래닝 UX블로그</title>
       <link>https://www.superplanning.co.kr/ux-blog/</link>
     </image>
+    <item>
+      <title>SI 프로젝트 UX컨설턴트·기획자 파견: 차세대 시스템 구축에서 UX 인력이 필요한 시점과 투입 방식</title>
+      <link>https://www.superplanning.co.kr/ux-blog/si-project-ux-consultant-planner-dispatch/</link>
+      <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/si-project-ux-consultant-planner-dispatch/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0900</pubDate>
+      <category>UX기획</category>
+      <dc:creator>슈퍼플래닝 UX기획팀</dc:creator>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/si-dispatch/si-project-ux-consultant-planner-dispatch-og.png" alt="SI 프로젝트 UX컨설턴트·기획자 파견: 차세대 시스템 구축에서 UX 인력이 필요한 시점과 투입 방식"></p><p>차세대 SI 프로젝트에 UX컨설턴트·UX기획자를 상주 또는 원격으로 투입하는 방법을 정리했습니다. 분석·설계 단계별 투입 시점과 산출물, 상주 파견과 원격 지원 비교, 특급·고급 UX 인력 파견 진행 순서까지 안내합니다.</p><h2>SI 프로젝트에 UX컨설턴트·UX기획자를 파견받을 수 있나요?</h2>
+      <p><strong>네, 가능합니다.</strong><br><strong>슈퍼플래닝은 차세대 시스템 구축·고도화 SI 프로젝트에 UX컨설턴트와 UX기획자를 상주 또는 원격 형태로 투입합니다.</strong><br>서울 강남·여의도, 세종시를 비롯한 서울·경기 전역의 프로젝트 현장에 상주할 수 있습니다.</p>
+      <ul>
+        <li><strong>투입 형태</strong> — 현장 상주 파견, 원격 지원, 상주와 원격을 함께 쓰는 병행 방식</li>
+        <li><strong>투입 인력</strong> — 프로젝트 경험이 풍부한 특급·고급 UX컨설턴트·UX기획자, 필요 시 개발자</li>
+        <li><strong>계약 형태</strong> — 원청 SI 기업과의 하도급·인력 공급 계약 경험 다수</li>
+        <li><strong>수행 분야</strong> — 대형 공공기관(세종시)·금융·안전 분야, H사 차세대 SI 프로젝트 등</li>
+      </ul>
+      <p><img src="https://www.superplanning.co.kr/images/ux-blog/si-dispatch/si-project-ux-consultant-planner-dispatch-cover.webp" alt="차세대 SI 프로젝트, UX 인력이 필요한가요? — 분석·설계 단계에 UX컨설턴트와 UI/UX기획자, 구현 단계에 개발자를 배치한 프로젝트 보드와 서울 강남·여의도·세종시 상주 지역" width="1200" height="630"></p><p><a href="https://www.superplanning.co.kr/ux-blog/si-project-ux-consultant-planner-dispatch/">전체 글 읽기</a></p>]]></description>
+    </item>
     <item>
       <title>온라인 설문조사 응답자 모집 대행: 구글폼 설문, 응답자만 따로 맡기는 법</title>
       <link>https://www.superplanning.co.kr/ux-blog/online-survey-respondent-recruiting-agency/</link>
@@ -155,16 +172,30 @@
       <pubDate>Wed, 28 Oct 2026 12:00:00 +0900</pubDate>
       <category>UX리서치</category>
       <dc:creator>슈퍼플래닝 사용자경험 연구소</dc:creator>
-      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/fgi-guide/fgi-og.png" alt="FGI(표적집단면접) 인터뷰 진행 방법: 인원·진행 순서·사례비 10~20만 원 기준"></p><p>FGI(표적집단면접)는 보통 한 그룹 6~8명이 90~120분 동안 참여하고, 참석자 사례비는 1인 10~20만 원 선입니다. 슈퍼플래닝 사용자경험 연구소가 FGI 진행 순서, 모더레이팅, 참석자 섭외와 사례비 기준을 정리했습니다.</p><h2>슈퍼플래닝은 FGI(표적집단면접)를 어떻게 진행하나요?</h2>
-      <p>슈퍼플래닝은 UX리서치를 전담하는 사용자경험 연구소가 FGI(Focus Group Interview, 표적집단면접)의 설계부터 참석자 섭외, 모더레이터 진행, 결과 보고서까지 한 번에 진행합니다.<br>보고서는 조사 결과 정리에서 끝내지 않고, UX기획·디자인팀과 함께 UI/UX 개선안까지 연결합니다.</p>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/fgi-guide/fgi-og.png" alt="FGI(표적집단면접) 인터뷰 진행 방법: 인원·진행 순서·사례비 10~20만 원 기준"></p><p>FGI(표적집단면접)는 보통 한 그룹 6~8명이 90~120분 동안 참여하고, 참석자 사례비는 1인 10~20만 원 선입니다. 슈퍼플래닝 사용자경험 연구소가 FGI 진행 순서, 모더레이팅, 참석자 섭외와 사례비 기준을 정리했습니다.</p><h2>FGI(표적집단면접)란 무엇이고, 언제 필요한가요?</h2>
+      <p>FGI(Focus Group Interview, 표적집단면접)는 조건에 맞는 인터뷰 대상자 6~8명을 한자리에 모아,<br>모더레이터(진행자)가 질문하고 반응을 관찰하는 그룹 인터뷰 조사 방법입니다.<br>한 번에 보통 90~120분 정도 진행합니다.</p>
       <ul>
-        <li><strong>올인원 진행</strong> — 조사 설계, 참석자 섭외, 모더레이팅, 분석·보고서를 한 프로젝트팀이 맡습니다.</li>
-        <li><strong>견적에 포함되는 항목</strong> — 참석자 섭외비, 인터뷰 사례비 지급, UX리서치 전문 Lab실 대여비, 모더레이터 진행비가 견적에 함께 들어갑니다.</li>
-        <li><strong>진행 기간</strong> — 조사 설계부터 보고서까지 보통 2~3주이며, 일정에 따라 단축할 수 있습니다.</li>
+        <li><strong>FGI가 잘 맞는 상황</strong> — 새 서비스 콘셉트에 대한 첫 반응, 브랜드·메시지 인식, 여러 사용자가 공통으로 느끼는 불편을 빠르게 모을 때</li>
+        <li><strong>다른 방법이 더 나은 상황</strong> — 민감한 주제나 개인 경험을 깊게 들어야 하면 1:1 인터뷰(IDI), 실제 화면에서 막히는 지점을 찾으려면 사용성 테스트(UT)가 적합합니다.</li>
       </ul>
-      <figure>
-        <img src="https://www.superplanning.co.kr/images/ux-blog/fgi-guide/fgi-cover.webp" alt="FGI 표적집단면접 진행 방법과 사례비 — 모더레이터 1명과 참석자 6명이 테이블에 둘러앉아 90~120분 동안 진행하는 FGI 구성, 슈퍼플래닝 사용자경험 연구소" width="1200" height="630">
-      </figure><p><a href="https://www.superplanning.co.kr/ux-blog/fgi-focus-group-interview-guide/">전체 글 읽기</a></p>]]></description>
+      <table class="compare-table">
+        <caption>FGI, IDI, UT 비교</caption>
+        <colgroup>
+          <col>
+          <col>
+          <col>
+          <col>
+        </colgroup>
+        <thead>
+          <tr><th>구분</th><th>FGI</th><th>IDI</th><th>UT</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>방식</td><td>여러 명이 함께 대화</td><td>1:1 심층 인터뷰</td><td>과제를 직접 수행</td></tr>
+          <tr><td>인원</td><td>그룹당 6~8명</td><td>1명씩</td><td>보통 5~8명</td></tr>
+          <tr><td>알 수 있는 것</td><td>공통 인식, 첫 반응</td><td>개인 경험, 속마음</td><td>막히는 화면, 이탈 지점</td></tr>
+          <tr><td>주의할 점</td><td>다른 사람 의견에 휩쓸림</td><td>시간과 비용이 큼</td><td>과제 설계에 따라 결과가 달라짐</td></tr>
+        </tbody>
+      </table><p><a href="https://www.superplanning.co.kr/ux-blog/fgi-focus-group-interview-guide/">전체 글 읽기</a></p>]]></description>
     </item>
     <item>
       <title>상세페이지 HTML 변환·퍼블리싱: 이미지 상세페이지를 검색·AI에 노출되는 텍스트로 바꾸는 방법</title>
