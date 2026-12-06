@@ -1,13 +1,13 @@
 ---
-title: "UX Research Agency in Korea | User Interviews, FGI & Usability Testing | SUPERPLANNING"
+title: "UX Research Agency in South Korea | Korean User Interviews, FGI & Usability Testing | SUPERPLANNING"
 description: "SUPERPLANNING is a UX research agency in Korea. We recruit Korean users, run user interviews, focus groups (FGI) and usability tests in our Seoul lab or remotely, and deliver research reports in English."
 keywords: "UX research agency Korea, user research Korea, usability testing Korea, usability testing Seoul, focus group Korea, recruit research participants Korea, Korean user interviews, remote usability testing Korea, English moderator Korea, research interpreter Korea, foreign residents in Korea research, Shopify store usability testing, SUPERPLANNING"
 canonical: "https://www.superplanning.co.kr/en/ux-research/"
 language: "en"
-updated: "2026-11-20"
+updated: "2026-12-06"
 ---
 
-# UX Research Agency in Korea | SUPERPLANNING (슈퍼플래닝)
+# UX Research Agency in South Korea | SUPERPLANNING (슈퍼플래닝)
 
 > SUPERPLANNING recruits Korean users, runs interviews and usability tests, and delivers research reports in English.
 >

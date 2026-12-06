@@ -164,7 +164,7 @@ FGI 진행 순서, 그룹 인원, 리서치 대상자 사례비(보통 1인 10~2
 - [국내 거주 외국인 인터뷰·사용성 테스트 대행: 다국적 섭외부터 통역·영문 보고서까지](https://www.superplanning.co.kr/ux-blog/foreign-resident-interview-usability-test-agency/)
 - [해외 자사몰 사용성 테스트(UT) 대행: 쇼피파이 해외몰 현지 사용자 섭외부터 영문 보고서까지](https://www.superplanning.co.kr/ux-blog/overseas-shopify-store-usability-test-agency/)
 - [외국인 사용자 앱 UX 체크리스트: 가입·본인인증·결제에서 막히는 지점과 개선 방법](https://www.superplanning.co.kr/ux-blog/foreign-user-app-ux-checklist/)
-- [UX Research Agency in Korea (English)](https://www.superplanning.co.kr/en/ux-research/)
+- [UX Research Agency in South Korea (English)](https://www.superplanning.co.kr/en/ux-research/)
 
 ---
 
