@@ -6,12 +6,30 @@
     <atom:link href="https://www.superplanning.co.kr/ux-blog/rss.xml" rel="self" type="application/rss+xml"/>
     <description>UX디자인 에이전시 슈퍼플래닝이 UX리서치·UX컨설팅·UX기획·UX라이팅·UI디자인·웹/앱 개발 실무 기준과 프로젝트 사례를 정리하는 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0900</lastBuildDate>
     <image>
       <url>https://www.superplanning.co.kr/og-thumbnail.png</url>
       <title>슈퍼플래닝 UX블로그</title>
       <link>https://www.superplanning.co.kr/ux-blog/</link>
     </image>
+    <item>
+      <title>차세대 프로젝트 화면설계서 작성 기준: 공공기관·금융 SI에서 수백 개 화면을 하나의 기준으로 맞추는 방법</title>
+      <link>https://www.superplanning.co.kr/ux-blog/next-generation-system-screen-design-spec-standard/</link>
+      <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/next-generation-system-screen-design-spec-standard/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <category>UX기획</category>
+      <dc:creator>슈퍼플래닝 UX기획팀</dc:creator>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/screen-spec/next-generation-system-screen-design-spec-standard-og.png" alt="차세대 프로젝트 화면설계서 작성 기준: 공공기관·금융 SI에서 수백 개 화면을 하나의 기준으로 맞추는 방법"></p><p>공공기관·금융 차세대 SI 프로젝트에서 화면설계서를 작성할 때 먼저 정해야 할 공통 기준을 정리했습니다. 화면 ID 체계, 화면 유형 템플릿, 조회 조건·목록 규칙, 버튼·메시지 문구, 변경 이력 관리까지 실무 기준으로 안내합니다.</p><h2>차세대 프로젝트 화면설계서, 무엇부터 정해야 하나요?</h2>
+      <p><strong>화면을 그리기 전에 모든 화면에 똑같이 적용할 공통 기준부터 정해야 합니다.</strong><br>공공기관·금융권 차세대 프로젝트는 수백 개의 화면을 여러 기획자와 개발팀이 동시에 만들기 때문입니다.</p>
+      <ul>
+        <li><strong>화면 ID·이름 체계</strong> — 모든 문서와 개발 소스가 같은 이름으로 화면을 부르게 합니다.</li>
+        <li><strong>화면 유형 템플릿</strong> — 조회·등록·상세·팝업처럼 자주 쓰는 화면의 기본 틀을 정합니다.</li>
+        <li><strong>조회 조건·목록 규칙</strong> — 검색 영역과 목록(그리드)의 배치와 동작을 통일합니다.</li>
+        <li><strong>버튼·메시지 문구 규칙</strong> — 같은 상황에는 같은 버튼 이름과 안내 문구를 씁니다.</li>
+        <li><strong>변경 이력 관리</strong> — 언제, 무엇이, 왜 바뀌었는지 누구나 찾을 수 있게 남깁니다.</li>
+      </ul>
+      <p><img src="https://www.superplanning.co.kr/images/ux-blog/screen-spec/next-generation-system-screen-design-spec-standard-cover.webp" alt="차세대 프로젝트 화면설계서 작성 기준 — 화면 ID, 화면 유형, 번호별 디스크립션이 정리된 화면설계서 예시" width="1200" height="630"></p><p><a href="https://www.superplanning.co.kr/ux-blog/next-generation-system-screen-design-spec-standard/">전체 글 읽기</a></p>]]></description>
+    </item>
     <item>
       <title>SI 프로젝트 UX컨설턴트·기획자 파견: 차세대 시스템 구축에서 UX 인력이 필요한 시점과 투입 방식</title>
       <link>https://www.superplanning.co.kr/ux-blog/si-project-ux-consultant-planner-dispatch/</link>
@@ -19,7 +37,7 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 +0900</pubDate>
       <category>UX기획</category>
       <dc:creator>슈퍼플래닝 UX기획팀</dc:creator>
-      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/si-dispatch/si-project-ux-consultant-planner-dispatch-og.png" alt="SI 프로젝트 UX컨설턴트·기획자 파견: 차세대 시스템 구축에서 UX 인력이 필요한 시점과 투입 방식"></p><p>차세대 SI 프로젝트에 UX컨설턴트·UX기획자를 상주 또는 원격으로 투입하는 방법을 정리했습니다. 분석·설계 단계별 투입 시점과 산출물, 상주 파견과 원격 지원 비교, 특급·고급 UX 인력 파견 진행 순서까지 안내합니다.</p><h2>SI 프로젝트에 UX컨설턴트·UX기획자를 파견받을 수 있나요?</h2>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/si-dispatch/si-project-ux-consultant-planner-dispatch-og.png" alt="SI 프로젝트 UX컨설턴트·기획자 파견: 차세대 시스템 구축에서 UX 인력이 필요한 시점과 투입 방식"></p><p>SI 프로젝트 UX기획자 파견·상주 전문 업체 슈퍼플래닝이 차세대 시스템 구축에 UX컨설턴트·UI/UX 기획 인력을 투입하는 방법을 정리했습니다. 분석·설계 단계별 투입 시점과 산출물, 상주 파견과 원격 지원 비교까지 안내합니다.</p><h2>SI 프로젝트에 UX컨설턴트·UX기획자를 파견받을 수 있나요?</h2>
       <p><strong>네, 가능합니다.</strong><br><strong>슈퍼플래닝은 차세대 시스템 구축·고도화 SI 프로젝트에 UX컨설턴트와 UX기획자를 상주 또는 원격 형태로 투입합니다.</strong><br>서울 강남·여의도, 세종시를 비롯한 서울·경기 전역의 프로젝트 현장에 상주할 수 있습니다.</p>
       <ul>
         <li><strong>투입 형태</strong> — 현장 상주 파견, 원격 지원, 상주와 원격을 함께 쓰는 병행 방식</li>

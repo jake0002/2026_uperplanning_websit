@@ -223,7 +223,13 @@
   </url>
   <url>
     <loc>https://www.superplanning.co.kr/ux-blog/si-project-ux-consultant-planner-dispatch/</loc>
-    <lastmod>2026-12-06T12:00:00+09:00</lastmod>
+    <lastmod>2026-12-07T12:00:00+09:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.superplanning.co.kr/ux-blog/next-generation-system-screen-design-spec-standard/</loc>
+    <lastmod>2026-12-07T12:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
