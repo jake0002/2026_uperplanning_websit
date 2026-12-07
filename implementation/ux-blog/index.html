@@ -1440,12 +1440,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="sp-toc-cap" aria-hidden="true">UX 블로그</p>
           <button type="button" class="sp-toc-toggle" aria-expanded="false" onclick="var a=this.parentNode; a.classList.toggle('sp-toc-open'); var o=a.classList.contains('sp-toc-open'); this.setAttribute('aria-expanded', o); this.textContent = o ? '카테고리 닫기 ▴' : '카테고리 보기 ▾';">카테고리 보기 ▾</button>
           <ul class="tree-list toc" id="categoryNav">
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">31</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">32</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="bookmark"><span class="doc-icon">📄</span> <span>★ 즐겨찾기 보기</span> <span class="badge-count" id="countFav">0</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="케이스 스터디"><span class="doc-icon">📄</span> <span>1. 케이스 스터디</span> <span class="badge-count">3</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX컨설팅"><span class="doc-icon">📄</span> <span>2. UX컨설팅</span> <span class="badge-count">6</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX리서치"><span class="doc-icon">📄</span> <span>3. UX리서치</span> <span class="badge-count">8</span></a></li>
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX기획"><span class="doc-icon">📄</span> <span>4. UX기획</span> <span class="badge-count">5</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX기획"><span class="doc-icon">📄</span> <span>4. UX기획</span> <span class="badge-count">6</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX라이팅"><span class="doc-icon">📄</span> <span>5. UX라이팅</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UI디자인"><span class="doc-icon">📄</span> <span>6. UI디자인</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="웹/앱 개발"><span class="doc-icon">📄</span> <span>7. 웹/앱 개발</span> <span class="badge-count">4</span></a></li>
@@ -1471,7 +1471,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="postit-grid" id="postitGrid">
           <noscript>
           <h2 style="margin:8px 0 6px 0; font-size:16px; font-weight:800;">UX블로그 — 주요 글 목록 (SSR fallback)</h2>
-          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 31건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
+          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 32건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
           </noscript>
 
             <article class="postit-card" data-id="1">
@@ -2187,6 +2187,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
             </article>
 
+            <article class="postit-card" data-id="46">
+              <div class="postit-top-band">
+                <span class="category-badge">UX기획</span>
+                <div class="card-actions">
+                  <button class="icon-action-btn" onclick="toggleBookmark(event, 46);" title="즐겨찾기 추가/제거">☆</button>
+                  <button class="icon-action-btn" onclick="sharePost(event, 46);" title="아티클 링크 공유하기">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                    <span style="font-size:11px; font-weight:800;">공유</span>
+                  </button>
+                </div>
+              </div>
+              <div class="postit-body" onclick="if (!event.target.closest('.icon-action-btn') && !event.target.closest('.tag-pill')) location.href='/ux-blog/ai-agent-era-ux-planning/';" style="cursor:pointer;">
+                <h3 class="postit-title"><a href="/ux-blog/ai-agent-era-ux-planning/" style="color:inherit; text-decoration:none;">AI 에이전트 시대 UX기획: 앱을 열지 않는 사용자를 위한 기능 단위 설계·신뢰 UX·대화형 UX라이팅</a></h3>
+                <p class="postit-excerpt"><a href="/ux-blog/ai-agent-era-ux-planning/" style="color:inherit; text-decoration:none;">사용자가 앱 대신 AI에게 일을 맡기는 AI 에이전트 시대에 UX기획이 무엇을 준비해야 하는지 정리했습니다. 기능 단위 설계, 실행 전 확인·권한·취소 같은 신뢰 UX, 대화형 UX라이팅, 화면을 남길 영역까지 실무 기준으로 안내합니다.</a></p>
+                <div class="postit-tags">
+                  <span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#UX기획');" style="cursor:pointer;" title="#UX기획 태그 포스팅 모아보기">#UX기획</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI에이전트');" style="cursor:pointer;" title="#AI에이전트 태그 포스팅 모아보기">#AI에이전트</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#UX라이팅');" style="cursor:pointer;" title="#UX라이팅 태그 포스팅 모아보기">#UX라이팅</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI서비스기획');" style="cursor:pointer;" title="#AI서비스기획 태그 포스팅 모아보기">#AI서비스기획</span>
+                </div>
+                <div class="postit-footer">
+                  <a href="/ux-blog/ai-agent-era-ux-planning/" class="read-time-btn" style="text-decoration:none;"><span>60초 만에 읽기</span><i class="sp-arr" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </article>
+
             <!-- Cards populated dynamically via JavaScript -->
           </div>
         
@@ -2630,6 +2653,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>공공기관·금융 차세대 SI 프로젝트에서 화면설계서를 작성할 때 먼저 정해야 할 공통 기준을 정리했습니다. 화면 ID 체계, 화면 유형 템플릿, 조회 조건·목록 규칙, 버튼·메시지 문구, 변경 이력 관리까지 실무 기준으로 안내합니다.</p>
           <blockquote>화면을 그리기 전에 모든 화면에 똑같이 적용할 공통 기준부터 정해야 합니다.</blockquote>
         `
+      },
+      {
+        id: 46,
+        category: "UX기획",
+        title: "AI 에이전트 시대 UX기획: 앱을 열지 않는 사용자를 위한 기능 단위 설계·신뢰 UX·대화형 UX라이팅",
+        excerpt: "사용자가 앱 대신 AI에게 일을 맡기는 AI 에이전트 시대에 UX기획이 무엇을 준비해야 하는지 정리했습니다. 기능 단위 설계, 실행 전 확인·권한·취소 같은 신뢰 UX, 대화형 UX라이팅, 화면을 남길 영역까지 실무 기준으로 안내합니다.",
+        readTime: 60,
+        tags: ["#UX기획", "#AI에이전트", "#UX라이팅", "#AI서비스기획"],
+        content: `
+          <h3>AI 에이전트 시대 UX기획: 앱을 열지 않는 사용자를 위한 기능 단위 설계·신뢰 UX·대화형 UX라이팅</h3>
+          <p>사용자가 앱 대신 AI에게 일을 맡기는 AI 에이전트 시대에 UX기획이 무엇을 준비해야 하는지 정리했습니다. 기능 단위 설계, 실행 전 확인·권한·취소 같은 신뢰 UX, 대화형 UX라이팅, 화면을 남길 영역까지 실무 기준으로 안내합니다.</p>
+          <blockquote>UX기획의 설계 대상이 "사용자가 보는 화면"에서 "AI가 이해하고 실행하는 기능"까지 넓어집니다.</blockquote>
+        `
       }
     ];
 
@@ -2799,7 +2835,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       42: "foreign-user-app-ux-checklist",
       43: "online-survey-respondent-recruiting-agency",
       44: "si-project-ux-consultant-planner-dispatch",
-      45: "next-generation-system-screen-design-spec-standard"
+      45: "next-generation-system-screen-design-spec-standard",
+      46: "ai-agent-era-ux-planning"
     };
     function postUrl(id) {
       return SLUG_MAP[id] ? "/ux-blog/" + SLUG_MAP[id] + "/" : "/ux-blog/post-" + id + "/";
