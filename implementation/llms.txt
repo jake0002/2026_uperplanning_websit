@@ -24,7 +24,7 @@
 - [웹/앱 개발](https://www.superplanning.co.kr/web-app-development/): 하이브리드·네이티브 앱, 웹서비스, DB·서버·프론트 풀스택, AI서비스 개발, IT유지보수. 퍼블리싱(웹 표준·반응형·관리자 화면, 퍼블리싱 단독 의뢰)과 제품 상세페이지 HTML 변환(온라인몰 규격 HTML 소스 제공). 퍼블리싱 이력: 국토교통부 공간 빅데이터 체계, KT OneBox, CJ대한통운, HD현대인프라코어, 한국비씨피솔루션즈
 - [AI활용 UX강의·AI 서비스기획 교육](https://www.superplanning.co.kr/ux-academy/): AI 활용 UX기획, 피그마, 바이브코딩 실무 강의, 기업 출강, 1:1 교육. 여성인력개발센터·청년 취업 기관(SBA 새싹캠퍼스 등)·KDT 교육기업(패스트캠퍼스 커널아카데미)·대학 대상 AI 서비스기획 교육(원데이 5시간·16시간 집중·250시간 장기 과정, 전국 출강·온라인) — [공공기관·기업 교육](https://www.superplanning.co.kr/ux-academy/#org-training). 대표강사 김휘수(UX기획자 제이크)를 포함한 4~5명의 강사(피그마 전문 강사·프로덕트 디자이너 과정 강사 등 협업 강사)가 함께 운영
 - [회사소개](https://www.superplanning.co.kr/ux-company/): 조직, 대표 소개, [UX 특허 현황](https://www.superplanning.co.kr/ux-company/#patents), 수상 및 언론 보도, UX컨설팅
-- [문의](https://www.superplanning.co.kr/contact/): 프로젝트 문의 및 견적 요청
+- [문의](https://www.superplanning.co.kr/contact/): 프로젝트 문의 및 견적 요청, [기업 프로젝트 RFP(제안요청서) 접수](https://www.superplanning.co.kr/contact/#rfp) — 웹·앱 구축·리뉴얼 제안(UX리서치·UI/UX기획·디자인~프론트엔드·백엔드 개발), 제안서·견적서 제출, 제안 발표(PT), 직접 계약·컨소시엄·하도급·인력 공급 가능
 
 ## UX 특허·디자인
 
