@@ -8,7 +8,7 @@
   var path = location.pathname.replace(/index\.html$/, '');
   var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) || '/' : path;
   var TITLES = {
-    '/ux-research/': 'UX리서치', '/ux-research/recruiting/': '인터뷰 대상자 섭외', '/ux-consulting/': 'UX컨설팅/진단', '/ux-writing/': 'UX라이팅', '/ux-design/': 'UX기획/디자인',
+    '/ux-research/': 'UX리서치', '/ux-research/recruiting/': '인터뷰 대상자 섭외', '/ux-research/panel/': '리서치 패널 등록', '/ux-consulting/': 'UX컨설팅/진단', '/ux-writing/': 'UX라이팅', '/ux-design/': 'UX기획/디자인',
     '/web-app-development/': '웹/앱개발', '/ux-academy/': 'AI-UX강의', '/ux-blog/': 'UX블로그',
     '/ux-company/': '회사소개', '/contact/': '문의하기'
   };
