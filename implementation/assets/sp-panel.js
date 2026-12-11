@@ -163,10 +163,11 @@
   });
 
   /* ---- 패널 등록 해지(문자 미사용): 휴대폰 번호 + 이름 + 출생연도가 모두 일치하면 즉시 파기. 서버 = /api/panel_withdraw.php
-     일치 여부와 관계없이 같은 결과 문구 = 다른 사람의 등록 여부가 드러나지 않음(서버도 같은 응답·요청 횟수 제한) ---- */
+     268: 세 값이 모두 맞아야 '해지 완료', 아니면 '일치하는 정보 없음'(서버 matched:false, 요청 횟수 제한 유지) ---- */
   var WM = window.SP_PANEL_WMSG = window.SP_PANEL_WMSG || {
     phone: '휴대폰 번호를 다시 확인해 주세요.', req: '등록한 휴대폰 번호·이름·출생연도를 모두 입력해 주세요.',
-    done: '요청을 처리했습니다.\n입력하신 정보와 일치하는 등록 정보는 모두 파기했습니다.',
+    done: '패널 등록이 해지되었습니다.\n등록 정보는 즉시 파기했습니다.',
+    none: '일치하는 등록 정보가 없습니다.\n휴대폰 번호·이름·출생연도를 다시 확인해 주세요.',
     fail: '처리 중 문제가 생겼습니다. 잠시 후 다시 시도해 주세요.', wait: '처리하는 중입니다…'
   };
   var dlg = document.getElementById('panel-wd'), opener = document.querySelector('.sp-wd-open');
@@ -195,7 +196,8 @@
         body: JSON.stringify({ action: 'withdraw', phone: normPhone(wph.value), name: wnm.value.trim(), birth_year: wby.value, lang: form.elements.lang.value }) })
         .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
         .then(function (x) {
-          if (x[0] && x[1] && x[1].ok) { wsay(WM.done); wgo.hidden = true; wfields.forEach(function (e) { e.disabled = true; }); }
+          if (x[0] && x[1] && x[1].ok && x[1].matched === false) { wsay(WM.none, true); wgo.disabled = false; }
+          else if (x[0] && x[1] && x[1].ok) { wsay(WM.done); wgo.hidden = true; wfields.forEach(function (e) { e.disabled = true; }); }
           else { wsay((x[1] && x[1].message) || WM.fail, true); wgo.disabled = false; }
         })
         .catch(function () { wsay(WM.fail, true); wgo.disabled = false; });
