@@ -59,14 +59,21 @@
   function syncChips() { [].forEach.call(form.querySelectorAll('.sp-pchip input'), function (i) { i.parentNode.classList.toggle('on', i.checked); }); }
   form.addEventListener('change', syncChips); syncChips();
 
-  /* 내용 보기 = 안내 상자 접기·펼치기 */
-  [].forEach.call(form.querySelectorAll('.sp-pf-view'), function (b) {
-    b.addEventListener('click', function () {
-      var n = document.getElementById(b.getAttribute('aria-controls')); if (!n) return;
-      var open = b.getAttribute('aria-expanded') !== 'true';
-      b.setAttribute('aria-expanded', open); n.hidden = !open;
-    });
-  });
+  /* 등록 완료 팝업: body 로 옮겨(창 zoom 영향 없음) 확인·바깥 클릭·Esc 로 닫기 */
+  var done = document.getElementById('panel-done');
+  if (done) {
+    document.body.appendChild(done);
+    var dclose = function () { if (done.close) done.close(); else done.removeAttribute('open'); };
+    done.querySelector('.sp-wd-go').addEventListener('click', dclose);
+    done.addEventListener('click', function (e) { if (e.target === done) dclose(); });
+  }
+
+  /* 전체 동의(기본 해제) — 누르면 필수·선택 4개를 한 번에 체크/해제, 하나라도 풀면 전체 동의도 풀림 */
+  var all = $('agree_all'), AG = ['agree_required', 'agree_optional', 'agree_age', 'agree_marketing'];
+  if (all) {
+    all.addEventListener('change', function () { var v = all.checked; AG.forEach(function (n) { var c = $(n); if (c.checked !== v) { c.checked = v; c.dispatchEvent(new Event('change', { bubbles: true })); } }); all.checked = v; });
+    form.addEventListener('change', function (e) { if (AG.indexOf(e.target.name) > -1) all.checked = AG.every(function (n) { return $(n).checked; }); });
+  }
 
   /* 광고성 정보: 이메일로만 발송(문자 미사용) — 동의하면 이메일 입력 필수 */
 
@@ -80,6 +87,23 @@
     fail: '등록 중 문제가 생겼습니다. 잠시 후 다시 시도해 주세요.', sending: '등록하는 중입니다…'
   };
   var msg = form.querySelector('.sp-pf-msg');
+  /* +82·0082·82 로 시작하는 국제 형식 → 010… (국내 휴대폰만 받음) */
+  function normPhone(v) {
+    var d = String(v || '').replace(/[^0-9]/g, '');
+    if (/^0082/.test(d)) d = d.slice(4); else if (/^82/.test(d) && d.length >= 11) d = d.slice(2);
+    if (/^1[016789]/.test(d)) d = '0' + d;
+    return d;
+  }
+  /* 칸 바로 아래 오류 문구(버튼 옆 메시지만으로는 화면 밖이라 안 보임) */
+  function fieldErr(el, t) {
+    var f = el && el.closest ? el.closest('.sp-pf-f, .sp-pf-c, fieldset') : null; if (!f) return;
+    var p = f.querySelector('.sp-pf-err');
+    if (!t) { if (p) p.remove(); return; }
+    if (!p) { p = document.createElement('p'); p.className = 'sp-pf-err'; p.setAttribute('role', 'alert'); f.appendChild(p); }
+    p.textContent = t;
+  }
+  form.addEventListener('input', function (e) { fieldErr(e.target, ''); });
+  form.addEventListener('change', function (e) { fieldErr(e.target, ''); });
   function say(t, err) { msg.hidden = false; msg.textContent = t; msg.classList.toggle('is-err', !!err); }
   function vals(n) { return [].map.call(form.querySelectorAll('input[name="' + n + '"]:checked'), function (i) { return i.value; }); }
   function mark(el, bad) { var f = el.closest('.sp-pf-f'); if (f) f.classList.toggle('is-invalid', bad); if (el.classList) el.classList.toggle('is-invalid', bad); }
@@ -93,8 +117,8 @@
       var n = fs.querySelector('input').name, b = !vals(n).length; fs.classList.toggle('is-invalid', b);
       if (b && !bad) bad = [fs.querySelector('input'), MSG.req];
     });
-    var ph = $('phone').value.replace(/[^0-9]/g, '');
-    if (!bad && !/^01[016789][0-9]{7,8}$/.test(ph)) bad = [$('phone'), MSG.phone];
+    var ph = normPhone($('phone').value);
+    if (!bad && !/^01[016789][0-9]{7,8}$/.test(ph)) { mark($('phone'), true); bad = [$('phone'), MSG.phone]; }
     var em = $('email').value.trim();
     if (!bad && em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) bad = [$('email'), MSG.email];
     var by = parseInt($('birth_year').value, 10);
@@ -107,11 +131,11 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var bad = check();
-    if (bad) { say(bad[1], true); try { bad[0].focus({ preventScroll: false }); } catch (x) {} return; }
+    if (bad) { say(bad[1], true); fieldErr(bad[0], bad[1]); try { bad[0].scrollIntoView({ block: 'center' }); bad[0].focus({ preventScroll: true }); } catch (x) {} return; }
     var opt = $('agree_optional').checked;
     var data = {
       name: $('name').value.trim(), birth_year: $('birth_year').value, gender: vals('gender')[0] || '',
-      phone: $('phone').value.trim(), sido: sido.value, sigungu: sgg.value, nationality: nat.value,
+      phone: normPhone($('phone').value), sido: sido.value, sigungu: sgg.value, nationality: nat.value,
       native_lang: vals('native_lang')[0] || '', korean_level: vals('korean_level')[0] || '', research_lang: vals('research_lang'),
       job: job.value, research_type: vals('research_type'), mode: vals('mode'),
       agree_required: 1, agree_age: 1, agree_optional: opt ? 1 : 0,
@@ -130,7 +154,9 @@
       .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
       .then(function (x) {
         if (x[0] && x[1] && x[1].ok) {
-          say(MSG.ok); form.reset(); syncSgg(); syncStay(); syncEmpty(); syncChips();
+          say(MSG.ok); form.reset(); if (all) all.checked = false; syncSgg(); syncStay(); syncEmpty(); syncChips(); btn.disabled = false;
+          var dn = document.getElementById('panel-done');   /* 265: 등록 완료 팝업 */
+          if (dn) { if (dn.showModal) dn.showModal(); else dn.setAttribute('open', ''); var ok = dn.querySelector('.sp-wd-go'); if (ok) ok.focus(); }
         } else { say((x[1] && x[1].message) || MSG.fail, true); btn.disabled = false; }
       })
       .catch(function () { say(MSG.fail, true); btn.disabled = false; });
@@ -163,10 +189,10 @@
       e.preventDefault();
       var empty = wfields.filter(function (x) { var b = !String(x.value).trim(); mark(x, b); return b; });
       if (empty.length) { wsay(WM.req, true); empty[0].focus(); return; }
-      if (!/^01[016789][0-9]{7,8}$/.test(wph.value.replace(/[^0-9]/g, ''))) { mark(wph, true); wsay(WM.phone, true); wph.focus(); return; }
+      if (!/^01[016789][0-9]{7,8}$/.test(normPhone(wph.value))) { mark(wph, true); wsay(WM.phone, true); wph.focus(); return; }
       wgo.disabled = true; wsay(WM.wait);
       fetch(wf.getAttribute('data-endpoint'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin',
-        body: JSON.stringify({ action: 'withdraw', phone: wph.value.trim(), name: wnm.value.trim(), birth_year: wby.value, lang: form.elements.lang.value }) })
+        body: JSON.stringify({ action: 'withdraw', phone: normPhone(wph.value), name: wnm.value.trim(), birth_year: wby.value, lang: form.elements.lang.value }) })
         .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
         .then(function (x) {
           if (x[0] && x[1] && x[1].ok) { wsay(WM.done); wgo.hidden = true; wfields.forEach(function (e) { e.disabled = true; }); }
@@ -215,7 +241,7 @@
     Object.keys(MSG).forEach(function (k) { MSG[k] = d && d.msg[k] || KO.msg[k]; });
     var W = window.SP_PANEL_WMSG; if (W) Object.keys(W).forEach(function (k) { W[k] = d && d.wmsg[k] || KO.wmsg[k]; });
     var pane = document.querySelector('.main-content-pane');
-    [pane, document.getElementById('panel-wd'), document.querySelector('.tree-list.toc')].forEach(function (el) { if (el) el.setAttribute('lang', lg); });
+    [pane, document.getElementById('panel-wd'), document.getElementById('panel-done'), document.querySelector('.tree-list.toc')].forEach(function (el) { if (el) el.setAttribute('lang', lg); });
     nodes('.sp-plang-b').forEach(function (b) { var on = b.getAttribute('data-lang') === lg; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
     form.elements.lang.value = lg;
     var m = form.querySelector('.sp-pf-msg'); if (m) m.hidden = true;
