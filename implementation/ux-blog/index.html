@@ -1441,7 +1441,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="sp-toc-cap" aria-hidden="true">UX 블로그</p>
           <button type="button" class="sp-toc-toggle" aria-expanded="false" onclick="var a=this.parentNode; a.classList.toggle('sp-toc-open'); var o=a.classList.contains('sp-toc-open'); this.setAttribute('aria-expanded', o); this.textContent = o ? '카테고리 닫기 ▴' : '카테고리 보기 ▾';">카테고리 보기 ▾</button>
           <ul class="tree-list toc" id="categoryNav">
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">35</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">37</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="bookmark"><span class="doc-icon">📄</span> <span>★ 즐겨찾기 보기</span> <span class="badge-count" id="countFav">0</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="케이스 스터디"><span class="doc-icon">📄</span> <span>1. 케이스 스터디</span> <span class="badge-count">3</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX컨설팅"><span class="doc-icon">📄</span> <span>2. UX컨설팅</span> <span class="badge-count">6</span></a></li>
@@ -1450,7 +1450,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX라이팅"><span class="doc-icon">📄</span> <span>5. UX라이팅</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UI디자인"><span class="doc-icon">📄</span> <span>6. UI디자인</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="웹/앱 개발"><span class="doc-icon">📄</span> <span>7. 웹/앱 개발</span> <span class="badge-count">6</span></a></li>
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX강의"><span class="doc-icon">📄</span> <span>8. UX강의</span> <span class="badge-count">3</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX강의"><span class="doc-icon">📄</span> <span>8. UX강의</span> <span class="badge-count">5</span></a></li>
           </ul>
         </aside>
 
@@ -1472,8 +1472,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="postit-grid" id="postitGrid">
           <noscript>
           <h2 style="margin:8px 0 6px 0; font-size:16px; font-weight:800;">UX블로그 — 주요 글 목록 (SSR fallback)</h2>
-          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 35건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
+          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 37건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
           </noscript>
+
+            <article class="postit-card" data-id="51">
+              <div class="postit-top-band">
+                <span class="category-badge">UX강의</span>
+                <div class="card-actions">
+                  <button class="icon-action-btn" onclick="toggleBookmark(event, 51);" title="즐겨찾기 추가/제거">☆</button>
+                  <button class="icon-action-btn" onclick="sharePost(event, 51);" title="아티클 링크 공유하기">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                    <span style="font-size:11px; font-weight:800;">공유</span>
+                  </button>
+                </div>
+              </div>
+              <div class="postit-body" onclick="if (!event.target.closest('.icon-action-btn') && !event.target.closest('.tag-pill')) location.href='/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/';" style="cursor:pointer;">
+                <h3 class="postit-title"><a href="/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/" style="color:inherit; text-decoration:none;">FDE(Forward Deployed Engineer)란? 직무 뜻과 UX·기획자가 준비하는 법</a></h3>
+                <p class="postit-excerpt"><a href="/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/" style="color:inherit; text-decoration:none;">FDE(Forward Deployed Engineer, 전방 배치 엔지니어)는 고객 현장에 들어가 문제를 찾고 AI로 풀어 실제 업무에 정착시키는 직무입니다. FDE의 시작과 국내 채용 흐름, SI 상주 인력·컨설턴트·AI빌더와의 차이, 업무 5단계, UX·기획자가 FDE를 준비하는 방법을 정리했습니다.</a></p>
+                <div class="postit-tags">
+                  <span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#FDE');" style="cursor:pointer;" title="#FDE 태그 포스팅 모아보기">#FDE</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI직무');" style="cursor:pointer;" title="#AI직무 태그 포스팅 모아보기">#AI직무</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AX교육');" style="cursor:pointer;" title="#AX교육 태그 포스팅 모아보기">#AX교육</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#UX강의');" style="cursor:pointer;" title="#UX강의 태그 포스팅 모아보기">#UX강의</span>
+                </div>
+                <div class="postit-footer">
+                  <a href="/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/" class="read-time-btn" style="text-decoration:none;"><span>60초 만에 읽기</span><i class="sp-arr" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="postit-card" data-id="50">
+              <div class="postit-top-band">
+                <span class="category-badge">UX강의</span>
+                <div class="card-actions">
+                  <button class="icon-action-btn" onclick="toggleBookmark(event, 50);" title="즐겨찾기 추가/제거">☆</button>
+                  <button class="icon-action-btn" onclick="sharePost(event, 50);" title="아티클 링크 공유하기">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                    <span style="font-size:11px; font-weight:800;">공유</span>
+                  </button>
+                </div>
+              </div>
+              <div class="postit-body" onclick="if (!event.target.closest('.icon-action-btn') && !event.target.closest('.tag-pill')) location.href='/ux-blog/ai-builder-job-role-skills-training/';" style="cursor:pointer;">
+                <h3 class="postit-title"><a href="/ux-blog/ai-builder-job-role-skills-training/" style="color:inherit; text-decoration:none;">AI빌더란? 직무 뜻·필요 역량 6가지·비개발자 준비 방법</a></h3>
+                <p class="postit-excerpt"><a href="/ux-blog/ai-builder-job-role-skills-training/" style="color:inherit; text-decoration:none;">AI빌더(AI Builder)는 AI 도구로 제품을 직접 만들고 그 결과까지 책임지는 직무입니다. 바이브코더·AI 엔지니어·서비스기획자와의 차이, AI빌더에게 필요한 역량 6가지, 비개발자가 AI빌더를 준비하는 5단계와 포트폴리오 구성법을 정리했습니다.</a></p>
+                <div class="postit-tags">
+                  <span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI빌더');" style="cursor:pointer;" title="#AI빌더 태그 포스팅 모아보기">#AI빌더</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI직무');" style="cursor:pointer;" title="#AI직무 태그 포스팅 모아보기">#AI직무</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#바이브코딩');" style="cursor:pointer;" title="#바이브코딩 태그 포스팅 모아보기">#바이브코딩</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#UX강의');" style="cursor:pointer;" title="#UX강의 태그 포스팅 모아보기">#UX강의</span>
+                </div>
+                <div class="postit-footer">
+                  <a href="/ux-blog/ai-builder-job-role-skills-training/" class="read-time-btn" style="text-decoration:none;"><span>60초 만에 읽기</span><i class="sp-arr" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </article>
 
             <article class="postit-card" data-id="49">
               <div class="postit-top-band">
@@ -2775,6 +2821,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>UX리서치 회사를 순위만 보고 고르면 조사 목적과 대상자가 어긋나기 쉽습니다. 인터뷰 대상자 섭외, 조건 검증, 리서치 설계, 모더레이터(진행자), 진행 환경, 결과물, 보안까지 UX리서치 회사 선택 기준 7가지와 조사 방법별 비교를 정리했습니다.</p>
           <blockquote>상담할 때 아래 7가지를 같은 질문으로 확인하면, 회사마다의 차이가 분명하게 보입니다.</blockquote>
         `
+      },
+      {
+        id: 50,
+        category: "UX강의",
+        title: "AI빌더란? 직무 뜻·필요 역량 6가지·비개발자 준비 방법",
+        excerpt: "AI빌더(AI Builder)는 AI 도구로 제품을 직접 만들고 그 결과까지 책임지는 직무입니다. 바이브코더·AI 엔지니어·서비스기획자와의 차이, AI빌더에게 필요한 역량 6가지, 비개발자가 AI빌더를 준비하는 5단계와 포트폴리오 구성법을 정리했습니다.",
+        readTime: 60,
+        tags: ["#AI빌더", "#AI직무", "#바이브코딩", "#UX강의"],
+        content: `
+          <h3>AI빌더란? 직무 뜻·필요 역량 6가지·비개발자 준비 방법</h3>
+          <p>AI빌더(AI Builder)는 AI 도구로 제품을 직접 만들고 그 결과까지 책임지는 직무입니다. 바이브코더·AI 엔지니어·서비스기획자와의 차이, AI빌더에게 필요한 역량 6가지, 비개발자가 AI빌더를 준비하는 5단계와 포트폴리오 구성법을 정리했습니다.</p>
+          <blockquote>정리하면 AI빌더는 서비스기획자의 "문제 정의"와 바이브코더의 "빠른 구현"을 한 사람이 함께 하는 직무에 가깝습니다.</blockquote>
+        `
+      },
+      {
+        id: 51,
+        category: "UX강의",
+        title: "FDE(Forward Deployed Engineer)란? 직무 뜻과 UX·기획자가 준비하는 법",
+        excerpt: "FDE(Forward Deployed Engineer, 전방 배치 엔지니어)는 고객 현장에 들어가 문제를 찾고 AI로 풀어 실제 업무에 정착시키는 직무입니다. FDE의 시작과 국내 채용 흐름, SI 상주 인력·컨설턴트·AI빌더와의 차이, 업무 5단계, UX·기획자가 FDE를 준비하는 방법을 정리했습니다.",
+        readTime: 60,
+        tags: ["#FDE", "#AI직무", "#AX교육", "#UX강의"],
+        content: `
+          <h3>FDE(Forward Deployed Engineer)란? 직무 뜻과 UX·기획자가 준비하는 법</h3>
+          <p>FDE(Forward Deployed Engineer, 전방 배치 엔지니어)는 고객 현장에 들어가 문제를 찾고 AI로 풀어 실제 업무에 정착시키는 직무입니다. FDE의 시작과 국내 채용 흐름, SI 상주 인력·컨설턴트·AI빌더와의 차이, 업무 5단계, UX·기획자가 FDE를 준비하는 방법을 정리했습니다.</p>
+          <blockquote>즉, 국내 FDE에게는 코딩 능력만큼 <strong>현장에서 문제를 찾아내는 능력</strong>이 중요합니다.</blockquote>
+        `
       }
     ];
 
@@ -2948,7 +3020,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       46: "ai-agent-era-ux-planning",
       47: "web-app-rfp-writing-guide",
       48: "web-app-agency-proposal-evaluation-criteria",
-      49: "ux-research-agency-selection-criteria"
+      49: "ux-research-agency-selection-criteria",
+      50: "ai-builder-job-role-skills-training",
+      51: "fde-forward-deployed-engineer-ux-planner-guide"
     };
     function postUrl(id) {
       return SLUG_MAP[id] ? "/ux-blog/" + SLUG_MAP[id] + "/" : "/ux-blog/post-" + id + "/";
