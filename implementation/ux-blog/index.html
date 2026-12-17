@@ -1441,7 +1441,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="sp-toc-cap" aria-hidden="true">UX 블로그</p>
           <button type="button" class="sp-toc-toggle" aria-expanded="false" onclick="var a=this.parentNode; a.classList.toggle('sp-toc-open'); var o=a.classList.contains('sp-toc-open'); this.setAttribute('aria-expanded', o); this.textContent = o ? '카테고리 닫기 ▴' : '카테고리 보기 ▾';">카테고리 보기 ▾</button>
           <ul class="tree-list toc" id="categoryNav">
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">38</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">39</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="bookmark"><span class="doc-icon">📄</span> <span>★ 즐겨찾기 보기</span> <span class="badge-count" id="countFav">0</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="케이스 스터디"><span class="doc-icon">📄</span> <span>1. 케이스 스터디</span> <span class="badge-count">3</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX컨설팅"><span class="doc-icon">📄</span> <span>2. UX컨설팅</span> <span class="badge-count">7</span></a></li>
@@ -1450,7 +1450,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX라이팅"><span class="doc-icon">📄</span> <span>5. UX라이팅</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UI디자인"><span class="doc-icon">📄</span> <span>6. UI디자인</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="웹/앱 개발"><span class="doc-icon">📄</span> <span>7. 웹/앱 개발</span> <span class="badge-count">6</span></a></li>
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX강의"><span class="doc-icon">📄</span> <span>8. UX강의</span> <span class="badge-count">5</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX강의"><span class="doc-icon">📄</span> <span>8. UX강의</span> <span class="badge-count">6</span></a></li>
           </ul>
         </aside>
 
@@ -1472,8 +1472,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="postit-grid" id="postitGrid">
           <noscript>
           <h2 style="margin:8px 0 6px 0; font-size:16px; font-weight:800;">UX블로그 — 주요 글 목록 (SSR fallback)</h2>
-          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 38건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
+          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 39건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
           </noscript>
+
+            <article class="postit-card" data-id="53">
+              <div class="postit-top-band">
+                <span class="category-badge">UX강의</span>
+                <div class="card-actions">
+                  <button class="icon-action-btn" onclick="toggleBookmark(event, 53);" title="즐겨찾기 추가/제거">☆</button>
+                  <button class="icon-action-btn" onclick="sharePost(event, 53);" title="아티클 링크 공유하기">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                    <span style="font-size:11px; font-weight:800;">공유</span>
+                  </button>
+                </div>
+              </div>
+              <div class="postit-body" onclick="if (!event.target.closest('.icon-action-btn') && !event.target.closest('.tag-pill')) location.href='/ux-blog/claude-figma-mcp-design-to-code-guide/';" style="cursor:pointer;">
+                <h3 class="postit-title"><a href="/ux-blog/claude-figma-mcp-design-to-code-guide/" style="color:inherit; text-decoration:none;">클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로</a></h3>
+                <p class="postit-excerpt"><a href="/ux-blog/claude-figma-mcp-design-to-code-guide/" style="color:inherit; text-decoration:none;">클로드(Claude)와 피그마를 피그마 공식 MCP 서버로 연결하면 피그마 화면을 동작하는 코드로 바꾸고, Claude Code로 만든 화면을 다시 피그마로 가져올 수 있습니다. 필요한 좌석, 연결 방법, 실무 활용법과 주의할 점을 UX에이전시 관점에서 정리했습니다.</a></p>
+                <div class="postit-tags">
+                  <span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#클로드피그마');" style="cursor:pointer;" title="#클로드피그마 태그 포스팅 모아보기">#클로드피그마</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#피그마MCP');" style="cursor:pointer;" title="#피그마MCP 태그 포스팅 모아보기">#피그마MCP</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#클로드코드');" style="cursor:pointer;" title="#클로드코드 태그 포스팅 모아보기">#클로드코드</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#바이브코딩');" style="cursor:pointer;" title="#바이브코딩 태그 포스팅 모아보기">#바이브코딩</span>
+                </div>
+                <div class="postit-footer">
+                  <a href="/ux-blog/claude-figma-mcp-design-to-code-guide/" class="read-time-btn" style="text-decoration:none;"><span>60초 만에 읽기</span><i class="sp-arr" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </article>
 
             <article class="postit-card" data-id="52">
               <div class="postit-top-band">
@@ -2883,6 +2906,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>AI 에이전트가 직접 로그인·비교·결제까지 하는 시대, 웹사이트와 앱은 AI 손님을 어떻게 맞이해야 할까요? 피클·뮤즈 차단과 허용 사례, 기능별 허용표, AI가 읽는 화면, WebMCP 공식 입구, 사람의 3초 승인 화면, 본인 기준 혜택까지 AI 에이전트 UX 설계 6가지 원칙과 체크리스트를 정리했습니다.</p>
           <blockquote>정리하면, 이제 선택지는 '막기'와 '열기' 둘 중 하나가 아닙니다.</blockquote>
         `
+      },
+      {
+        id: 53,
+        category: "UX강의",
+        title: "클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로",
+        excerpt: "클로드(Claude)와 피그마를 피그마 공식 MCP 서버로 연결하면 피그마 화면을 동작하는 코드로 바꾸고, Claude Code로 만든 화면을 다시 피그마로 가져올 수 있습니다. 필요한 좌석, 연결 방법, 실무 활용법과 주의할 점을 UX에이전시 관점에서 정리했습니다.",
+        readTime: 60,
+        tags: ["#클로드피그마", "#피그마MCP", "#클로드코드", "#바이브코딩"],
+        content: `
+          <h3>클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로</h3>
+          <p>클로드(Claude)와 피그마를 피그마 공식 MCP 서버로 연결하면 피그마 화면을 동작하는 코드로 바꾸고, Claude Code로 만든 화면을 다시 피그마로 가져올 수 있습니다. 필요한 좌석, 연결 방법, 실무 활용법과 주의할 점을 UX에이전시 관점에서 정리했습니다.</p>
+          <blockquote>AI가 만든 결과물은 초안입니다.</blockquote>
+        `
       }
     ];
 
@@ -3059,7 +3095,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       49: "ux-research-agency-selection-criteria",
       50: "ai-builder-job-role-skills-training",
       51: "fde-forward-deployed-engineer-ux-planner-guide",
-      52: "ai-agent-ux-design-guide-axo"
+      52: "ai-agent-ux-design-guide-axo",
+      53: "claude-figma-mcp-design-to-code-guide"
     };
     function postUrl(id) {
       return SLUG_MAP[id] ? "/ux-blog/" + SLUG_MAP[id] + "/" : "/ux-blog/post-" + id + "/";

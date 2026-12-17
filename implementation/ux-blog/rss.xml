@@ -13,6 +13,34 @@
       <link>https://www.superplanning.co.kr/ux-blog/</link>
     </image>
     <item>
+      <title>클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로</title>
+      <link>https://www.superplanning.co.kr/ux-blog/claude-figma-mcp-design-to-code-guide/</link>
+      <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/claude-figma-mcp-design-to-code-guide/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <category>UX강의</category>
+      <dc:creator>슈퍼플래닝 AI-UX교육팀</dc:creator>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/claude-figma/claude-figma-mcp-design-to-code-guide-og.png" alt="클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로"></p><p>클로드(Claude)와 피그마를 피그마 공식 MCP 서버로 연결하면 피그마 화면을 동작하는 코드로 바꾸고, Claude Code로 만든 화면을 다시 피그마로 가져올 수 있습니다. 필요한 좌석, 연결 방법, 실무 활용법과 주의할 점을 UX에이전시 관점에서 정리했습니다.</p><h2>클로드 피그마 연동이란 무엇인가요?</h2>
+      <p><strong>클로드 피그마 연동은 Claude와 피그마를 '피그마 MCP 서버'로 연결해 디자인과 코드를 오가는 방식입니다.</strong><br>MCP(Model Context Protocol)는 AI가 외부 도구의 정보를 직접 읽고 쓰도록 이어 주는 표준 연결 방식입니다.<br>피그마가 공식 MCP 서버를 제공하고 있어, Claude가 화면 캡처가 아니라 레이아웃·변수·컴포넌트 정보를 직접 읽습니다.</p>
+      <table class="compare-table">
+        <caption>클로드 피그마 연동으로 할 수 있는 일</caption>
+        <colgroup>
+          <col>
+          <col>
+          <col>
+        </colgroup>
+        <thead>
+          <tr><th>방향</th><th>하는 일</th><th>실무 활용</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>피그마 → 코드</td><td>피그마 프레임 링크를 주면 Claude가 디자인을 읽고 웹·앱 코드로 구현</td><td>기획·디자인 시안을 동작하는 화면으로 빠르게 확인</td></tr>
+          <tr><td>코드 → 피그마</td><td>Claude Code로 만든 화면을 "Send this to Figma" 요청으로 편집 가능한 레이어로 가져오기</td><td>코드로 만든 여러 안을 캔버스에 펼쳐 놓고 팀 리뷰</td></tr>
+          <tr><td>피그마 캔버스 작업</td><td>Claude Code가 디자인 시스템의 컴포넌트·변수로 피그마에 직접 화면을 그리고 수정(베타)</td><td>반복적인 화면 제작과 수정 시간 단축</td></tr>
+        </tbody>
+      </table>
+      <p>코드에서 피그마로 가져오는 기능은 2026년 2월 피그마가 'Claude Code to Figma'로 발표했습니다. (참고: Figma 블로그 — Claude Code to Figma 발표)<br>이후 Claude Code 같은 AI 에이전트가 디자인 시스템을 활용해 캔버스에 직접 작업하는 기능도 베타로 공개되었습니다. (참고: Figma 블로그 — 에이전트의 캔버스 작업)</p>
+      <p><img src="https://www.superplanning.co.kr/images/ux-blog/claude-figma/claude-figma-mcp-design-to-code-guide-cover.webp" alt="클로드 피그마 연동 가이드 — 피그마 MCP로 피그마 화면(캔버스)을 코드로, 코드를 다시 피그마로 바꾸는 흐름, 슈퍼플래닝 AI-UX교육팀" width="1200" height="630"></p><p><a href="https://www.superplanning.co.kr/ux-blog/claude-figma-mcp-design-to-code-guide/">전체 글 읽기</a></p>]]></description>
+    </item>
+    <item>
       <title>AI 에이전트 UX 설계 가이드: AI를 &#x27;두 번째 사용자&#x27;로 보는 6가지 원칙</title>
       <link>https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/</link>
       <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/</guid>

@@ -68,6 +68,7 @@
 - [AI빌더란? 직무 뜻·필요 역량 6가지·비개발자 준비 방법](https://www.superplanning.co.kr/ux-blog/ai-builder-job-role-skills-training/): UX강의
 - [FDE(Forward Deployed Engineer)란? 직무 뜻과 UX·기획자가 준비하는 법](https://www.superplanning.co.kr/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/): UX강의
 - [AI 에이전트 UX 설계 가이드: AI를 '두 번째 사용자'로 보는 6가지 원칙](https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/): UX컨설팅
+- [클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로](https://www.superplanning.co.kr/ux-blog/claude-figma-mcp-design-to-code-guide/): UX강의
 - [국내 거주 외국인 인터뷰·사용성 테스트 대행: 다국적 섭외부터 통역·영문 보고서까지](https://www.superplanning.co.kr/ux-blog/foreign-resident-interview-usability-test-agency/): UX리서치
 - [사용자 인터뷰 대상자 섭외 대행: 섭외·사례비 지급만 따로 맡기는 법](https://www.superplanning.co.kr/ux-blog/user-interview-participant-recruiting-agency/): UX리서치
 - [AI 서비스기획 교육 강사 출강: AI 활용 창업 교육부터 AI기반 UX/UI 콘텐츠 디자인 과정까지, 현업 UX에이전시가 직접 강의합니다](https://www.superplanning.co.kr/ux-blog/ai-service-planning-training-instructor-guide/): UX강의
