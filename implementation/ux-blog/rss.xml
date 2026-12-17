@@ -6,12 +6,28 @@
     <atom:link href="https://www.superplanning.co.kr/ux-blog/rss.xml" rel="self" type="application/rss+xml"/>
     <description>UX디자인 에이전시 슈퍼플래닝이 UX리서치·UX컨설팅·UX기획·UX라이팅·UI디자인·웹/앱 개발 실무 기준과 프로젝트 사례를 정리하는 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0900</lastBuildDate>
     <image>
       <url>https://www.superplanning.co.kr/og-thumbnail.png</url>
       <title>슈퍼플래닝 UX블로그</title>
       <link>https://www.superplanning.co.kr/ux-blog/</link>
     </image>
+    <item>
+      <title>AI 에이전트 UX 설계 가이드: AI를 &#x27;두 번째 사용자&#x27;로 보는 6가지 원칙</title>
+      <link>https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/</link>
+      <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <category>UX컨설팅</category>
+      <dc:creator>슈퍼플래닝 사용자경험 연구소</dc:creator>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/ai-agent-ux/ai-agent-ux-design-guide-axo-og.png" alt="AI 에이전트 UX 설계 가이드: AI를 &#x27;두 번째 사용자&#x27;로 보는 6가지 원칙"></p><p>AI 에이전트가 직접 로그인·비교·결제까지 하는 시대, 웹사이트와 앱은 AI 손님을 어떻게 맞이해야 할까요? 피클·뮤즈 차단과 허용 사례, 기능별 허용표, AI가 읽는 화면, WebMCP 공식 입구, 사람의 3초 승인 화면, 본인 기준 혜택까지 AI 에이전트 UX 설계 6가지 원칙과 체크리스트를 정리했습니다.</p><h2>AI 에이전트 UX 설계란 무엇인가요?</h2>
+      <p><strong>AI 에이전트 UX 설계는 AI를 '두 번째 사용자'로 보고 화면과 흐름을 설계하는 방법입니다.</strong><br>지금까지 UX는 사람이 눈으로 보고 손으로 누르는 상황만 전제했습니다.<br>하지만 AI 에이전트는 화면을 읽고, 버튼의 뜻을 추측하고, 정해진 목표만 빠르게 끝냅니다.</p>
+      <ul>
+        <li><strong>사람</strong> — 믿고 맡길 수 있는지 확인하고, 최종 결정을 내리는 사용자</li>
+        <li><strong>AI 에이전트</strong> — 사람을 대신해 찾고, 비교하고, 입력하고, 실행하는 사용자</li>
+      </ul>
+      <p>AI 에이전트가 막힘없이 탐색·결제를 끝내도록 돕는 최적화를<br>'에이전트 경험 최적화(AXO, Agent Experience Optimization)'라고 부르기도 합니다.</p>
+      <p><img src="https://www.superplanning.co.kr/images/ux-blog/ai-agent-ux/ai-agent-ux-design-guide-axo-cover.webp" alt="AI 에이전트 UX 설계 가이드 — 사람과 AI 에이전트를 함께 사용자로 보는 6가지 원칙" width="1200" height="630"></p><p><a href="https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/">전체 글 읽기</a></p>]]></description>
+    </item>
     <item>
       <title>FDE(Forward Deployed Engineer)란? 직무 뜻과 UX·기획자가 준비하는 법</title>
       <link>https://www.superplanning.co.kr/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/</link>
