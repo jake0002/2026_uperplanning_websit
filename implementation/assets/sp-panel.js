@@ -155,6 +155,7 @@
       .then(function (x) {
         if (x[0] && x[1] && x[1].ok) {
           say(MSG.ok); form.reset(); if (all) all.checked = false; syncSgg(); syncStay(); syncEmpty(); syncChips(); btn.disabled = false;
+          try { (window.dataLayer = window.dataLayer || []).push({ event: 'panel_signup', panel_lang: data.lang || 'ko', form_page: location.pathname }); } catch (e) {}   /* 282: 등록 완료 측정(개인정보 없음) */
           var dn = document.getElementById('panel-done');   /* 265: 등록 완료 팝업 */
           if (dn) { if (dn.showModal) dn.showModal(); else dn.setAttribute('open', ''); var ok = dn.querySelector('.sp-wd-go'); if (ok) ok.focus(); }
         } else { say((x[1] && x[1].message) || MSG.fail, true); btn.disabled = false; }
