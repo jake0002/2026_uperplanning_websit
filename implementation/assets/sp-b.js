@@ -326,7 +326,8 @@
       '<button type="button" class="w95-btn" data-spb-copy="jake@superplanning.co.kr">복사</button></div>' +
       '<p class="sp-pop-note">서류전형 합격자에 한해 개별통보를 드리며, 지원서 허위 작성시 합격이 취소 될 수 있습니다.</p></div>' }
   };
-  var css = '#spbPopOv{position:fixed;inset:0;z-index:9999999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(17,17,17,.45)}' +
+  var css = '#spbPopOv{position:fixed;inset:0;z-index:9999999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(22,26,32,.42);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}' +   /* 284: 메인 팝업(#spbDim)과 같은 딤 */
+    'html.sp-b #spbPopOv .win{box-shadow:0 24px 64px rgba(10,14,20,.30),0 2px 8px rgba(10,14,20,.12) !important}' +   /* 284: 흰 빛 번짐 그림자 → 메인 .spb-modal-top 과 같은 그림자 */
     '#spbPopOv .win{position:relative;display:flex;flex-direction:column;max-width:calc((100vw - 32px) / var(--k,1));max-height:calc((100vh - 32px) / var(--k,1))}' +
     '#spbPopOv .w-title{display:flex;align-items:center;justify-content:space-between;flex:none}' +
     '#spbPopOv .t-actions{display:flex}#spbPopOv .w-body{flex:1;min-height:0;overflow:auto}' +
