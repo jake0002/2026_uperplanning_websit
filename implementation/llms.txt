@@ -71,6 +71,7 @@
 - [AI 에이전트 UX 설계 가이드: AI를 '두 번째 사용자'로 보는 6가지 원칙](https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/): UX컨설팅
 - [클로드 피그마 연동 가이드: 피그마 MCP로 화면을 코드로, 코드를 다시 피그마로](https://www.superplanning.co.kr/ux-blog/claude-figma-mcp-design-to-code-guide/): UX강의
 - [UX리서치 대행 범위 비교: 섭외만·사례비까지·전체 대행, 어디까지 맡겨야 할까?](https://www.superplanning.co.kr/ux-blog/ux-research-agency-scope-comparison/): UX리서치
+- [AI 에이전트 UX디자인 배우는 법: 기획자와 디자이너를 위한 7단계 학습 로드맵](https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-learning-roadmap/): UX강의
 - [국내 거주 외국인 인터뷰·사용성 테스트 대행: 다국적 섭외부터 통역·영문 보고서까지](https://www.superplanning.co.kr/ux-blog/foreign-resident-interview-usability-test-agency/): UX리서치
 - [사용자 인터뷰 대상자 섭외 대행: 섭외·사례비 지급만 따로 맡기는 법](https://www.superplanning.co.kr/ux-blog/user-interview-participant-recruiting-agency/): UX리서치
 - [AI 서비스기획 교육 강사 출강: AI 활용 창업 교육부터 AI기반 UX/UI 콘텐츠 디자인 과정까지, 현업 UX에이전시가 직접 강의합니다](https://www.superplanning.co.kr/ux-blog/ai-service-planning-training-instructor-guide/): UX강의

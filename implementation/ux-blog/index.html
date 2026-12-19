@@ -1445,7 +1445,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="sp-toc-cap" aria-hidden="true">UX 블로그</p>
           <button type="button" class="sp-toc-toggle" aria-expanded="false" onclick="var a=this.parentNode; a.classList.toggle('sp-toc-open'); var o=a.classList.contains('sp-toc-open'); this.setAttribute('aria-expanded', o); this.textContent = o ? '카테고리 닫기 ▴' : '카테고리 보기 ▾';">카테고리 보기 ▾</button>
           <ul class="tree-list toc" id="categoryNav">
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">40</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link active" data-category="all"><span class="doc-icon">📄</span> <span>전체글 보기</span> <span class="badge-count" id="countAll">41</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="bookmark"><span class="doc-icon">📄</span> <span>★ 즐겨찾기 보기</span> <span class="badge-count" id="countFav">0</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="케이스 스터디"><span class="doc-icon">📄</span> <span>1. 케이스 스터디</span> <span class="badge-count">3</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX컨설팅"><span class="doc-icon">📄</span> <span>2. UX컨설팅</span> <span class="badge-count">7</span></a></li>
@@ -1454,7 +1454,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX라이팅"><span class="doc-icon">📄</span> <span>5. UX라이팅</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UI디자인"><span class="doc-icon">📄</span> <span>6. UI디자인</span> <span class="badge-count">1</span></a></li>
             <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="웹/앱 개발"><span class="doc-icon">📄</span> <span>7. 웹/앱 개발</span> <span class="badge-count">6</span></a></li>
-            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX강의"><span class="doc-icon">📄</span> <span>8. UX강의</span> <span class="badge-count">6</span></a></li>
+            <li class="tree-item"><a href="javascript:void(0)" class="tree-link" data-category="UX강의"><span class="doc-icon">📄</span> <span>8. UX강의</span> <span class="badge-count">7</span></a></li>
           </ul>
         </aside>
 
@@ -1476,8 +1476,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="postit-grid" id="postitGrid">
           <noscript>
           <h2 style="margin:8px 0 6px 0; font-size:16px; font-weight:800;">UX블로그 — 주요 글 목록 (SSR fallback)</h2>
-          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 40건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
+          <p style="margin:0 0 10px 0; font-size:13px; line-height:1.55; color:#333;">본 페이지는 자바스크립트를 활성화하시면 41건의 전체 글·검색·태그 필터링을 보실 수 있습니다.</p>
           </noscript>
+
+            <article class="postit-card" data-id="55">
+              <div class="postit-top-band">
+                <span class="category-badge">UX강의</span>
+                <div class="card-actions">
+                  <button class="icon-action-btn" onclick="toggleBookmark(event, 55);" title="즐겨찾기 추가/제거">☆</button>
+                  <button class="icon-action-btn" onclick="sharePost(event, 55);" title="아티클 링크 공유하기">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                    <span style="font-size:11px; font-weight:800;">공유</span>
+                  </button>
+                </div>
+              </div>
+              <div class="postit-body" onclick="if (!event.target.closest('.icon-action-btn') && !event.target.closest('.tag-pill')) location.href='/ux-blog/ai-agent-ux-design-learning-roadmap/';" style="cursor:pointer;">
+                <h3 class="postit-title"><a href="/ux-blog/ai-agent-ux-design-learning-roadmap/" style="color:inherit; text-decoration:none;">AI 에이전트 UX디자인 배우는 법: 기획자와 디자이너를 위한 7단계 학습 로드맵</a></h3>
+                <p class="postit-excerpt"><a href="/ux-blog/ai-agent-ux-design-learning-roadmap/" style="color:inherit; text-decoration:none;">AI가 사용자 대신 예약·결제까지 실행하는 시대, 기획자와 디자이너는 무엇을 배워야 할까요? 실행 범위 정하기부터 대화 흐름, 사람 승인, 실패 복구, AI 에이전트 UI디자인, AXO, 시나리오 검증까지 7단계 학습 로드맵과 단계별 연습 과제를 정리했습니다.</a></p>
+                <div class="postit-tags">
+                  <span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI에이전트UX');" style="cursor:pointer;" title="#AI에이전트UX 태그 포스팅 모아보기">#AI에이전트UX</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AI에이전트UX강의');" style="cursor:pointer;" title="#AI에이전트UX강의 태그 포스팅 모아보기">#AI에이전트UX강의</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#AXO');" style="cursor:pointer;" title="#AXO 태그 포스팅 모아보기">#AXO</span><span class="tag-pill" onclick="event.stopPropagation(); filterByTag('#UX강의');" style="cursor:pointer;" title="#UX강의 태그 포스팅 모아보기">#UX강의</span>
+                </div>
+                <div class="postit-footer">
+                  <a href="/ux-blog/ai-agent-ux-design-learning-roadmap/" class="read-time-btn" style="text-decoration:none;"><span>60초 만에 읽기</span><i class="sp-arr" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </article>
 
             <article class="postit-card" data-id="54">
               <div class="postit-top-band">
@@ -2959,6 +2982,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>UX리서치 대행은 전부 맡기는 것만 있는 것이 아닙니다. 인터뷰 대상자 섭외만, 섭외와 사례비 지급, 설문 응답자 모집, 조사 설계부터 보고서까지 전체 대행으로 나눠 비교하고, 팀 상황별로 맞는 범위와 계약 전 확인 항목, 기간을 정리했습니다.</p>
           <blockquote>우리 팀에 없는 단계만 골라 맡길 때 일정과 내부 리소스를 가장 효율적으로 쓸 수 있습니다.</blockquote>
         `
+      },
+      {
+        id: 55,
+        category: "UX강의",
+        title: "AI 에이전트 UX디자인 배우는 법: 기획자와 디자이너를 위한 7단계 학습 로드맵",
+        excerpt: "AI가 사용자 대신 예약·결제까지 실행하는 시대, 기획자와 디자이너는 무엇을 배워야 할까요? 실행 범위 정하기부터 대화 흐름, 사람 승인, 실패 복구, AI 에이전트 UI디자인, AXO, 시나리오 검증까지 7단계 학습 로드맵과 단계별 연습 과제를 정리했습니다.",
+        readTime: 60,
+        tags: ["#AI에이전트UX", "#AI에이전트UX강의", "#AXO", "#UX강의"],
+        content: `
+          <h3>AI 에이전트 UX디자인 배우는 법: 기획자와 디자이너를 위한 7단계 학습 로드맵</h3>
+          <p>AI가 사용자 대신 예약·결제까지 실행하는 시대, 기획자와 디자이너는 무엇을 배워야 할까요? 실행 범위 정하기부터 대화 흐름, 사람 승인, 실패 복구, AI 에이전트 UI디자인, AXO, 시나리오 검증까지 7단계 학습 로드맵과 단계별 연습 과제를 정리했습니다.</p>
+          <blockquote>되돌리기 어려운 행동 앞에는 반드시 사람 승인 단계를 둔다</blockquote>
+        `
       }
     ];
 
@@ -3137,7 +3173,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       51: "fde-forward-deployed-engineer-ux-planner-guide",
       52: "ai-agent-ux-design-guide-axo",
       53: "claude-figma-mcp-design-to-code-guide",
-      54: "ux-research-agency-scope-comparison"
+      54: "ux-research-agency-scope-comparison",
+      55: "ai-agent-ux-design-learning-roadmap"
     };
     function postUrl(id) {
       return SLUG_MAP[id] ? "/ux-blog/" + SLUG_MAP[id] + "/" : "/ux-blog/post-" + id + "/";
