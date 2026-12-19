@@ -96,7 +96,7 @@ AI빌더와 FDE(Forward Deployed Engineer)는 AI로 실제 문제를 풀고, 그
 - 집중 과정 2~3일, 16시간: 기업 직무교육, AI빌더 실습 부트캠프
 - 1:1 코스 2·5·8·12시간: AI빌더·FDE 취업·이직 준비, 포트폴리오 코칭
 
-관련 글: [AI빌더란? 직무 뜻·필요 역량 6가지·비개발자 준비 방법](https://www.superplanning.co.kr/ux-blog/ai-builder-job-role-skills-training/) · [FDE(Forward Deployed Engineer)란? 직무 뜻과 UX·기획자가 준비하는 법](https://www.superplanning.co.kr/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/)
+관련 글: [AI빌더란? 직무 뜻·필요 역량 6가지·비개발자 준비 방법](https://www.superplanning.co.kr/ux-blog/ai-builder-job-role-skills-training/) · [FDE 뜻: Forward Deployed Engineer(전방 배치 엔지니어) 직무와 UX·기획자 준비법](https://www.superplanning.co.kr/ux-blog/fde-forward-deployed-engineer-ux-planner-guide/)
 
 ## 3. 강사진
 
