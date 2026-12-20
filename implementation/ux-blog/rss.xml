@@ -6,12 +6,40 @@
     <atom:link href="https://www.superplanning.co.kr/ux-blog/rss.xml" rel="self" type="application/rss+xml"/>
     <description>UX디자인 에이전시 슈퍼플래닝이 UX리서치·UX컨설팅·UX기획·UX라이팅·UI디자인·웹/앱 개발 실무 기준과 프로젝트 사례를 정리하는 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0900</lastBuildDate>
     <image>
       <url>https://www.superplanning.co.kr/og-thumbnail.png</url>
       <title>슈퍼플래닝 UX블로그</title>
       <link>https://www.superplanning.co.kr/ux-blog/</link>
     </image>
+    <item>
+      <title>모두의 창업 발표 평가 전, 앱에서 꼭 점검할 UX 체크리스트 7가지</title>
+      <link>https://www.superplanning.co.kr/ux-blog/modoo-startup-pitch-app-ux-checklist/</link>
+      <guid isPermaLink="true">https://www.superplanning.co.kr/ux-blog/modoo-startup-pitch-app-ux-checklist/</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0900</pubDate>
+      <category>UX컨설팅</category>
+      <dc:creator>슈퍼플래닝 사용자경험 연구소</dc:creator>
+      <description><![CDATA[<p><img src="https://www.superplanning.co.kr/images/ux-blog/modoo-pitch/modoo-startup-pitch-app-ux-checklist-og.png" alt="모두의 창업 발표 평가 전, 앱에서 꼭 점검할 UX 체크리스트 7가지"></p><p>모두의 창업 2라운드 선정팀이 2027년 2월 지역별 발표 평가 전에 앱에서 꼭 점검할 UX 체크리스트 7가지를 정리했습니다. 첫 화면, 핵심 기능 동선, 회원가입, 빈 화면·오류, AI가 만든 문구, 사용자 테스트, 시연 준비까지 항목별 점검 방법을 담았습니다.</p><h2>모두의 창업 2라운드, 지금 어디까지 왔나요?</h2>
+      <p><strong>2026년 12월 보도 기준으로, 2라운드 선정이 끝나고 최종 라운드를 앞둔 단계입니다.</strong><br>아래 내용은 보도를 바탕으로 정리한 것이며,<br>세부 일정과 방식은 주관기관의 공식 공고를 꼭 확인해 주세요.</p>
+      <table class="compare-table">
+        <caption>모두의 창업 2라운드 주요 내용(2026년 12월 보도 기준)</caption>
+        <colgroup>
+          <col>
+          <col>
+        </colgroup>
+        <thead>
+          <tr><th>구분</th><th>내용</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2라운드 선정</td><td>약 9만 3천 명이 지원해 2,200명이 선정(일반·기술 1,000명, 로컬 1,200명)</td></tr>
+          <tr><td>선정팀 지원</td><td>초기 사업화 자금, 멘토링, 규제 검토, GPU, 협약보증</td></tr>
+          <tr><td>최종 라운드</td><td>2027년 2월 지역 평가(보도상 명칭: 지역 오디션)를 거쳐 최종 400명을 선발할 예정</td></tr>
+          <tr><td>2027년 운영 계획</td><td>예산 4,411억 원 규모로 연 2회, 총 2만 명 운영 예정</td></tr>
+          <tr><td>선정팀 업종</td><td>IT 31.8%, 생활 14.8%, 바이오·의료 10.2% 순</td></tr>
+        </tbody>
+      </table>
+      <p>참고: 관련 보도(2026년 12월 19일)</p><p><a href="https://www.superplanning.co.kr/ux-blog/modoo-startup-pitch-app-ux-checklist/">전체 글 읽기</a></p>]]></description>
+    </item>
     <item>
       <title>AI 에이전트 UX디자인 배우는 법: 기획자와 디자이너를 위한 7단계 학습 로드맵</title>
       <link>https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-learning-roadmap/</link>
@@ -598,7 +626,7 @@
       <dc:creator>슈퍼플래닝 사용자경험 연구소</dc:creator>
       <description><![CDATA[<p><img src="https://www.superplanning.co.kr/og-thumbnail.png?v=20260923" alt="스타트업이라면 반드시 UX컨설팅이 필요한 5가지 이유"></p><p>스타트업의 가장 비싼 실수는 사용자가 원하지 않는 기능을 빠르게 만드는 것입니다. UX컨설팅이 개발비를 쓰기 전에 그 실수를 걸러내는 5가지 이유와 단계별 활용법을 정리했습니다.</p><h2>스타트업에게 UX컨설팅은 사치일까요?</h2>
       <p>초기 스타트업은 인력도 예산도 빠듯합니다.<br>그래서 "일단 개발부터 하고, UX는 사용자가 늘면 그때 보자"는 결정이 흔합니다.<br>하지만 CB Insights가 2023년 이후 문을 닫은 벤처투자 스타트업 431곳을 분석한 결과, <strong>43%가 제품-시장 적합성(PMF) 실패</strong>를 폐업 원인으로 꼽았습니다.<br>가장 많이 꼽힌 원인은 자금 소진(70%)이지만, 보고서도 지적하듯 이는 대부분 마지막 결과일 뿐입니다.<br>그 앞에는 "사용자가 원하지 않거나, 원해도 쓰기 어려운 제품"이 있는 경우가 많습니다.</p>
-      <p>UX컨설팅은 화면을 예쁘게 다듬는 일이 아닙니다.<br><strong>사용자가 실제로 겪는 문제와 우리 제품이 풀려는 문제가 맞물리는지</strong>를 개발비가 쓰이기 전에 확인하는 일입니다.<br>방향을 한 번 잘못 잡는 것이 치명적인 스타트업일수록, UX컨설팅은 사치가 아니라 가장 저렴한 리스크 관리 수단에 가깝습니다.</p><p><a href="https://www.superplanning.co.kr/ux-blog/startup-ux-consulting-reasons/">전체 글 읽기</a></p>]]></description>
+      <p>UX컨설팅은 화면을 예쁘게 다듬는 일이 아닙니다.<br><strong>사용자가 실제로 겪는 문제와 우리 제품이 풀려는 문제가 맞물리는지</strong>를 개발비가 쓰이기 전에 확인하는 일입니다.<br>방향을 한 번 잘못 잡는 것이 치명적인 스타트업일수록, UX컨설팅은 사치가 아니라 가장 저렴한 리스크 관리 수단에 가깝습니다.<br>슈퍼플래닝의 <a href="https://www.superplanning.co.kr/ux-consulting/">UX컨설팅·UX진단 서비스</a>도 이 확인에서 시작합니다.</p><p><a href="https://www.superplanning.co.kr/ux-blog/startup-ux-consulting-reasons/">전체 글 읽기</a></p>]]></description>
     </item>
     <item>
       <title>AI에게 와이어프레임을 맡기기 전에 먼저 정해야 하는 UX 기준</title>
