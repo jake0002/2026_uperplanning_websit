@@ -1,6 +1,6 @@
 ---
-title: "스타트업 UX진단 | 슈퍼플래닝 (Superplanning) - AI로 만든 MVP·시제품 UX진단·개선 디자인"
-description: "AI·바이브코딩으로 만든 MVP를 UX 전문가가 진단하고 개선합니다. 모두의 창업·예비창업패키지·초기창업패키지·청년창업사관학교 선정팀의 MVP UX기획·UI디자인·앱 개발과 외주용역 집행 서류까지 함께 준비합니다."
+title: "스타트업 UX진단·UX컨설팅 | 슈퍼플래닝 (Superplanning) - AI로 만든 MVP 앱 UI/UX 개선"
+description: "AI·바이브코딩으로 만든 MVP 앱을 UX 전문가가 진단하고 개선합니다. 모두의 창업·예비창업패키지·초기창업패키지·청년창업사관학교 선정팀의 MVP UX기획·UI디자인·앱 개발과 외주용역 집행 서류까지 함께 준비합니다."
 keywords: "스타트업 UX진단, MVP UX진단, AI MVP UX 개선, 바이브코딩 시제품 UX, 시제품 사용성 테스트, 스타트업 UX컨설팅, 정부지원사업 MVP 개발, 정부지원사업 앱 개발 외주, 창업지원사업 외주용역, 외주용역비 집행 서류, 모두의 창업, 모두의 창업 선불카드, 예비창업패키지, 예창패 외주, 초기창업패키지, 초창패 외주, 창업도약패키지, 청년창업사관학교, 창업중심대학, 발표 평가 UX 체크리스트, 데모데이 앱 점검, 슈퍼플래닝, Superplanning"
 canonical: "https://www.superplanning.co.kr/ux-consulting/startup/"
 updated: "2026-12-20"
