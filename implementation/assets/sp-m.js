@@ -4,7 +4,7 @@
   var MQ = window.matchMedia('(max-width: 768px)');
   var BASE = /^\/m-preview\//.test(location.pathname) ? '/m-preview' : '';   /* 212: 실서버는 '' , 테스트 폴더는 /m-preview */
   var KAKAO = 'https://open.kakao.com/o/sovRKoMi', TEL = 'tel:031-699-3298';
-  var PDF = '/Superplanning_Company_Brochure.pdf?v=194', PAGES = 32;
+  var PDF = '/Superplanning_Company_Brochure.pdf?v=194', PAGES = 33;
   var path = location.pathname.replace(/index\.html$/, '');
   var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) || '/' : path;
   var TITLES = {
@@ -170,8 +170,8 @@
   function buildViewer() {
     viewerBuilt = true;
     var pages = '';
-    var L = isEn ? { alt: 'SUPERPLANNING company profile, page ', altE: '', aria: 'Portfolio — SUPERPLANNING company profile', t: 'Portfolio', s: 'Company profile & portfolio (Korean)', dlA: 'Download PDF (32 pages, about 19MB)', dl: 'Download PDF', full: 'Full screen' }
-      : { alt: '슈퍼플래닝 회사소개서 ', altE: '쪽', aria: '포트폴리오 — 슈퍼플래닝 회사소개서', t: '포트폴리오', s: '슈퍼플래닝 회사소개서 및 포트폴리오', dlA: '회사소개서 PDF 다운로드 (32쪽, 약 19MB)', dl: 'PDF 다운로드', full: '전체 화면 보기' };
+    var L = isEn ? { alt: 'SUPERPLANNING company profile, page ', altE: '', aria: 'Portfolio — SUPERPLANNING company profile', t: 'Portfolio', s: 'Company profile & portfolio (Korean)', dlA: 'Download PDF (33 pages, about 9MB)', dl: 'Download PDF', full: 'Full screen' }
+      : { alt: '슈퍼플래닝 회사소개서 ', altE: '쪽', aria: '포트폴리오 — 슈퍼플래닝 회사소개서', t: '포트폴리오', s: '슈퍼플래닝 회사소개서 및 포트폴리오', dlA: '회사소개서 PDF 다운로드 (33쪽, 약 9MB)', dl: 'PDF 다운로드', full: '전체 화면 보기' };
     for (var i = 1; i <= PAGES; i++) pages += '<figure class="spm-pg" data-n="' + i + '"><img src="/images/brochure/brochure-' + pad(i) + '.webp" alt="' + L.alt + i + L.altE + '" width="1200" height="675" loading="' + (i < 3 ? 'eager' : 'lazy') + '" decoding="async"></figure>';
     var s = document.createElement('div');
     s.id = 'spmPf'; s.className = 'spm-sheet spm-pf'; s.setAttribute('role', 'dialog'); s.setAttribute('aria-modal', 'true'); s.setAttribute('aria-label', L.aria); s.setAttribute('aria-hidden', 'true');
