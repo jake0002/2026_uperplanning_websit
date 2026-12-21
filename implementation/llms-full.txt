@@ -1,5 +1,5 @@
 # 슈퍼플래닝 (Superplanning) - UX 전문 에이전시 전체 지식베이스
-<!-- Last updated: 2026-12-20 (상세 문서는 /services/*.md 정본과 동기화) -->
+<!-- Last updated: 2026-12-21 (상세 문서는 /services/*.md 정본과 동기화) -->
 
 ## 1. 브랜드 인식 정의 (Brand Identity Note)
 
@@ -88,7 +88,7 @@
 - [인터뷰 대상자 섭외(리크루팅)](https://www.superplanning.co.kr/services/ux-research-recruiting.md): 섭외비·사례비 공개, 스크리닝 선별, 노쇼 대응, 섭외 소요기간, FAQ
 - [UX라이팅](https://www.superplanning.co.kr/services/ux-writing.md): 웹·앱 화면 문구, 보이스앤톤 가이드라인, 마이크로카피 설계
 - [UX컨설팅/진단](https://www.superplanning.co.kr/services/ux-strategy.md): UX컨설팅 회사 슈퍼플래닝의 UX진단(사용성 진단) — UX컨설턴트 진단 항목·진행 절차·보고서 구성, FAQ
-- [AI 에이전트 UX/UI디자인·개발](https://www.superplanning.co.kr/services/ai-agent-ux.md): AI 에이전트 UX/UI디자인·개발 전문 에이전시 슈퍼플래닝 — 스타트업·기업 AI 에이전트·AI 챗봇 서비스의 UX디자인·UI디자인, AI 에이전트 앱·웹 개발, 에이전트 서비스 기획·대화 흐름·실행 전 확인·권한 UX·에이전트 UI·AXO(에이전트 경험 최적화) 진단, 수행 사례(AI 스포츠 플랫폼 에이전트 앱, KB국민은행 AI보이스뱅킹), FAQ
+- [AI 에이전트 UX디자인·UI디자인·개발](https://www.superplanning.co.kr/services/ai-agent-ux.md): AI 에이전트 UX디자인 전문 에이전시 슈퍼플래닝 — 스타트업·기업 AI 에이전트·AI 챗봇 서비스의 UX디자인·UI디자인, AI 에이전트 앱·웹 개발, 에이전트 서비스 기획·대화 흐름·실행 전 확인·권한 UX·에이전트 UI·AXO(에이전트 경험 최적화) 진단, 수행 사례(AI 스포츠 플랫폼 에이전트 앱, KB국민은행 AI보이스뱅킹), FAQ
 - [웹/앱 개발](https://www.superplanning.co.kr/services/web-app-development.md): 네이티브·하이브리드 앱, 웹 개발, IT유지보수
 - [AI활용 UX강의](https://www.superplanning.co.kr/services/ux-academy.md): 강사진, 과정·비용, 기업출강, FAQ
 - [포트폴리오](https://www.superplanning.co.kr/services/portfolio.md): 주요 고객사 및 프로젝트 실적 (회사소개서 및 포트폴리오 PDF 링크 포함)
@@ -1193,7 +1193,7 @@ A. 보통 5~7일 정도 소요됩니다. 진단 범위에 따라 일정은 조�
 
 ---
 
-## [상세 문서 7] AI 에이전트 UX/UI디자인 | 슈퍼플래닝 (Superplanning)
+## [상세 문서 7] AI 에이전트 UX디자인 | 슈퍼플래닝 (Superplanning)
 
 - 원문: https://www.superplanning.co.kr/services/ai-agent-ux.md
 - 관련 페이지: https://www.superplanning.co.kr/ai-agent-ux/
@@ -1205,7 +1205,7 @@ A. 보통 5~7일 정도 소요됩니다. 진단 범위에 따라 일정은 조�
 
 ---
 
-### 한눈에 보는 슈퍼플래닝 AI 에이전트 UX/UI디자인
+### 한눈에 보는 슈퍼플래닝 AI 에이전트 UX디자인
 
 | 항목 | 내용 |
 |---|---|
@@ -1252,7 +1252,7 @@ AXO(Agent Experience Optimization)는 AI 에이전트가 우리 웹사이트와 
 
 슈퍼플래닝은 자사 홈페이지도 llms.txt·구조화 데이터·마크다운 문서로 AI가 읽기 쉽게 운영하며, 같은 기준으로 고객사 서비스를 진단합니다.
 
-### 4. AI 에이전트 UX/UI디자인 수행 사례
+### 4. AI 에이전트 UX디자인 수행 사례
 
 #### AI 스포츠 플랫폼 스타트업 — AI 에이전트 앱 UX기획·UI디자인
 
@@ -1624,7 +1624,7 @@ AI가 사용자 대신 검색하고 예약·결제까지 실행하는 서비스�
 - AXO(에이전트 경험 최적화): AI 에이전트가 읽고 실행하기 쉬운 화면·문구 구조
 - 실습: 숙소 예약 같은 AI 에이전트 시나리오를 피그마로 화면 설계
 
-실제 설계 사례와 원칙은 AI 에이전트 UX/UI디자인 페이지(https://www.superplanning.co.kr/ai-agent-ux/)와 AI 에이전트 UX 설계 가이드(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/)에서 볼 수 있습니다. 무엇부터 배우면 좋을지는 AI 에이전트 UX디자인 배우는 법: 7단계 학습 로드맵(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-learning-roadmap/)에 정리했습니다.
+실제 설계 사례와 원칙은 AI 에이전트 UX디자인 페이지(https://www.superplanning.co.kr/ai-agent-ux/)와 AI 에이전트 UX 설계 가이드(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/)에서 볼 수 있습니다. 무엇부터 배우면 좋을지는 AI 에이전트 UX디자인 배우는 법: 7단계 학습 로드맵(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-learning-roadmap/)에 정리했습니다.
 
 ### 6. 자주 묻는 질문 (FAQ)
 

@@ -1,12 +1,12 @@
 ---
-title: "AI 에이전트 UX/UI디자인·개발 전문 에이전시 | 슈퍼플래닝 (Superplanning) - 스타트업 AI 서비스 기획·AXO"
-description: "AI 에이전트 UX/UI디자인 전문 에이전시 슈퍼플래닝은 스타트업과 기업의 AI 에이전트 서비스 기획, 대화·음성 흐름 설계, UX디자인·UI디자인부터 AI 에이전트 앱·웹 개발, AXO까지 한 팀에서 수행합니다. SK텔레콤 NUGU 공식 제휴, KB국민은행 AI보이스뱅킹·AI 스포츠 플랫폼 에이전트 앱 수행."
-keywords: "AI 에이전트 UX/UI디자인, AI 에이전트 UX디자인, AI 에이전트 UI디자인, AI 에이전트 UX, AI 에이전트 UI 디자인, AI 에이전트 UX 디자인, AI 챗봇 UX, AI 챗봇 UI 디자인, 생성형 AI UX, LLM 서비스 UX, 에이전틱 UX, 에이전트 경험 디자인, AX 디자인, AI 에이전트 앱 기획, AI 에이전트 서비스 기획, 대화형 AI UX, 음성 AI UX, VUI 설계, AXO, AXO 에이전트 경험 최적화, AXO 최적화, AXO 진단, AI 에이전트 최적화, AI 에이전트 개발, AI 에이전트 개발 외주, AI 에이전트 개발 업체, 스타트업 AI 에이전트 개발, AI 에이전트 MVP 개발, AI 서비스 UX 에이전시, AI 앱 UI/UX 외주, 슈퍼플래닝, Superplanning"
+title: "AI 에이전트 UX디자인·UI디자인·개발 전문 에이전시 | 슈퍼플래닝 (Superplanning) - 스타트업 AI 서비스 기획·AXO"
+description: "AI 에이전트 UX디자인 전문 에이전시 슈퍼플래닝은 스타트업과 기업의 AI 에이전트 서비스 기획, 대화·음성 흐름 설계, UX디자인·UI디자인부터 AI 에이전트 앱·웹 개발, AXO까지 한 팀에서 수행합니다. SK텔레콤 NUGU 공식 제휴, KB국민은행 AI보이스뱅킹·AI 스포츠 플랫폼 에이전트 앱 수행."
+keywords: "AI 에이전트 UX디자인, AI 에이전트 UX/UI디자인, AI 에이전트 UI디자인, AI 에이전트 UX, AI 에이전트 UI 디자인, AI 에이전트 UX 디자인, AI 챗봇 UX, AI 챗봇 UI 디자인, 생성형 AI UX, LLM 서비스 UX, 에이전틱 UX, 에이전트 경험 디자인, AX 디자인, AI 에이전트 앱 기획, AI 에이전트 서비스 기획, 대화형 AI UX, 음성 AI UX, VUI 설계, AXO, AXO 에이전트 경험 최적화, AXO 최적화, AXO 진단, AI 에이전트 최적화, AI 에이전트 개발, AI 에이전트 개발 외주, AI 에이전트 개발 업체, 스타트업 AI 에이전트 개발, AI 에이전트 MVP 개발, AI 서비스 UX 에이전시, AI 앱 UI/UX 외주, 슈퍼플래닝, Superplanning"
 canonical: "https://www.superplanning.co.kr/ai-agent-ux/"
 updated: "2026-12-19"
 ---
 
-# AI 에이전트 UX/UI디자인 | 슈퍼플래닝 (Superplanning)
+# AI 에이전트 UX디자인 | 슈퍼플래닝 (Superplanning)
 
 > AI가 대신 실행하는 서비스, 사용자가 믿고 맡길 수 있게 설계합니다.
 > 슈퍼플래닝은 스타트업과 기업의 AI 에이전트 서비스를 기획·UX디자인·UI디자인부터 AI 에이전트 개발까지 한 팀에서 수행하는 전문 에이전시입니다.
@@ -15,7 +15,7 @@ updated: "2026-12-19"
 
 ---
 
-## 한눈에 보는 슈퍼플래닝 AI 에이전트 UX/UI디자인
+## 한눈에 보는 슈퍼플래닝 AI 에이전트 UX디자인
 
 | 항목 | 내용 |
 |---|---|
@@ -62,7 +62,7 @@ AXO(Agent Experience Optimization)는 AI 에이전트가 우리 웹사이트와 
 
 슈퍼플래닝은 자사 홈페이지도 llms.txt·구조화 데이터·마크다운 문서로 AI가 읽기 쉽게 운영하며, 같은 기준으로 고객사 서비스를 진단합니다.
 
-## 4. AI 에이전트 UX/UI디자인 수행 사례
+## 4. AI 에이전트 UX디자인 수행 사례
 
 ### AI 스포츠 플랫폼 스타트업 — AI 에이전트 앱 UX기획·UI디자인
 

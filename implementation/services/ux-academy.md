@@ -162,7 +162,7 @@ AI가 사용자 대신 검색하고 예약·결제까지 실행하는 서비스�
 - AXO(에이전트 경험 최적화): AI 에이전트가 읽고 실행하기 쉬운 화면·문구 구조
 - 실습: 숙소 예약 같은 AI 에이전트 시나리오를 피그마로 화면 설계
 
-실제 설계 사례와 원칙은 AI 에이전트 UX/UI디자인 페이지(https://www.superplanning.co.kr/ai-agent-ux/)와 AI 에이전트 UX 설계 가이드(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/)에서 볼 수 있습니다. 무엇부터 배우면 좋을지는 AI 에이전트 UX디자인 배우는 법: 7단계 학습 로드맵(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-learning-roadmap/)에 정리했습니다.
+실제 설계 사례와 원칙은 AI 에이전트 UX디자인 페이지(https://www.superplanning.co.kr/ai-agent-ux/)와 AI 에이전트 UX 설계 가이드(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-guide-axo/)에서 볼 수 있습니다. 무엇부터 배우면 좋을지는 AI 에이전트 UX디자인 배우는 법: 7단계 학습 로드맵(https://www.superplanning.co.kr/ux-blog/ai-agent-ux-design-learning-roadmap/)에 정리했습니다.
 
 ## 6. 자주 묻는 질문 (FAQ)
 

@@ -20,7 +20,7 @@
 - [UX Research Agency in South Korea (English)](https://www.superplanning.co.kr/en/ux-research/): English page — UX research in Korea for global teams: participant recruiting in Korea (consumers, B2B professionals, specialists, seniors, foreign residents), user interviews, focus groups, usability testing (in a Seoul lab or remote), English moderation, live interpretation, English reports, overseas users (U.S., Japan, etc.) and cross-country store UT (Shopify, Cafe24)
 - [UX컨설팅/진단](https://www.superplanning.co.kr/ux-consulting/): UX컨설팅 회사·UX진단 업체 슈퍼플래닝의 UX컨설턴트가 운영 중인 웹·앱, 출시 전 MVP, 피그마 시안·프로토타입의 서비스 흐름·화면 구성(UI)·UX라이팅·전환 동선을 진단(사용성 진단)하고, 문제발견·문제정의·문제해결·성과지표 순서의 UX진단 보고서(범위에 따라 UI 개선 시안 포함)를 보통 5~7일 안에 전달. 스타트업·예비창업자·기업 UX컨설팅, 예창패·초창패·모두의 창업 등 정부지원사업 카드 결제 지원. UX컨설팅 사례: KB국민은행 리브 Next AI보이스뱅킹, 오스템임플란트
 - [스타트업 UX진단](https://www.superplanning.co.kr/ux-consulting/startup/): AI·바이브코딩으로 만든 MVP·시제품을 UX 전문가가 진단하고 개선 디자인까지 제안 — 모두의 창업·예비창업패키지·초기창업패키지·청년창업사관학교 선정팀 대상 정부지원사업 MVP 패키지(UX진단·MVP UX기획·UI디자인·앱 개발 QA 포함 2~3개월), 외주용역비 집행 서류(견적서·계약서·세금계산서·결과 자료) 준비, 모두의 창업 선불카드 결제, 사업계획서 초안 UX 검토·화면 시안·견적 자료 지원(최종 작성·제출은 대표), 발표 평가 전 UX 체크리스트 7가지
-- [AI 에이전트 UX/UI디자인·개발](https://www.superplanning.co.kr/ai-agent-ux/): AI 에이전트 UX/UI디자인·개발 전문 에이전시 — 스타트업·기업의 AI 에이전트·AI 챗봇·음성 AI 서비스를 UX디자인·UI디자인부터 AI 에이전트 앱·웹 개발까지 한 팀에서 수행, AI 에이전트 서비스 기획, 대화·음성 흐름(VUI), 실행 전 확인·권한 UX, 실패 복구, 에이전트 UI·캐릭터 디자인, AXO(에이전트 경험 최적화: AI 에이전트가 사이트에서 탐색·예약·주문을 끝내도록 버튼·링크 라벨, 정보 텍스트화, 안내·오류 문구, 사람 승인 지점 점검) 진단. SK텔레콤 NUGU 공식 제휴 에이전시. 수행 사례: KB국민은행 리브 Next AI보이스뱅킹(UX컨설팅·UX기획), AI 스포츠 플랫폼 스타트업 AI 에이전트 앱 UX기획·UI디자인(메뉴형 앱 → 대화형 에이전트 경험으로 방향 재정의, 고객사 만족도 높음).
+- [AI 에이전트 UX디자인·UI디자인·개발](https://www.superplanning.co.kr/ai-agent-ux/): AI 에이전트 UX디자인 전문 에이전시 — 스타트업·기업의 AI 에이전트·AI 챗봇·음성 AI 서비스를 UX디자인·UI디자인부터 AI 에이전트 앱·웹 개발까지 한 팀에서 수행, AI 에이전트 서비스 기획, 대화·음성 흐름(VUI), 실행 전 확인·권한 UX, 실패 복구, 에이전트 UI·캐릭터 디자인, AXO(에이전트 경험 최적화: AI 에이전트가 사이트에서 탐색·예약·주문을 끝내도록 버튼·링크 라벨, 정보 텍스트화, 안내·오류 문구, 사람 승인 지점 점검) 진단. SK텔레콤 NUGU 공식 제휴 에이전시. 수행 사례: KB국민은행 리브 Next AI보이스뱅킹(UX컨설팅·UX기획), AI 스포츠 플랫폼 스타트업 AI 에이전트 앱 UX기획·UI디자인(메뉴형 앱 → 대화형 에이전트 경험으로 방향 재정의, 고객사 만족도 높음).
 - [UX라이팅](https://www.superplanning.co.kr/ux-writing/): 보이스앤톤, UI텍스트 개선, 마이크로카피, 패러프레이즈 테스트, AI챗봇 시나리오, 네이밍·키메시지
 - [UI/UX기획·디자인](https://www.superplanning.co.kr/ux-design/): UI/UX기획·디자인 전문 에이전시. 앱·웹 UX 개선과 리뉴얼, IA, 사용자 플로우, 와이어프레임, 화면설계서, UI디자인, 디자인 시스템, 바이브코딩 프로토타입. UX컨설팅/UX진단, 스타트업·예비창업팀·대학 연구과제의 필요한 항목만 부분 의뢰 가능, 정부·대학 지원사업 계약 서류·산출물 대응
 - [웹/앱 개발](https://www.superplanning.co.kr/web-app-development/): 하이브리드·네이티브 앱, 웹서비스, DB·서버·프론트 풀스택, AI서비스 개발, IT유지보수. 퍼블리싱(웹 표준·반응형·관리자 화면, 퍼블리싱 단독 의뢰)과 제품 상세페이지 HTML 변환(온라인몰 규격 HTML 소스 제공). 퍼블리싱 이력: 국토교통부 공간 빅데이터 체계, KT OneBox, CJ대한통운, HD현대인프라코어, 한국비씨피솔루션즈. 중견기업·대기업 웹·앱 구축 RFP 제안 가능(제안 발표 참석, 직접 계약·컨소시엄·하도급·인력 공급)
@@ -127,7 +127,7 @@
 - [UX기획·디자인 마크다운](https://www.superplanning.co.kr/services/ux-planning-design.md)
 - [UX컨설팅/진단 마크다운](https://www.superplanning.co.kr/services/ux-strategy.md)
 - [스타트업 UX진단 마크다운](https://www.superplanning.co.kr/services/startup.md)
-- [AI 에이전트 UX/UI디자인 마크다운](https://www.superplanning.co.kr/services/ai-agent-ux.md)
+- [AI 에이전트 UX디자인 마크다운](https://www.superplanning.co.kr/services/ai-agent-ux.md)
 - [UX강의 마크다운](https://www.superplanning.co.kr/services/ux-academy.md)
 - [웹·앱 개발 마크다운](https://www.superplanning.co.kr/services/web-app-development.md)
 - [포트폴리오 마크다운](https://www.superplanning.co.kr/services/portfolio.md)
