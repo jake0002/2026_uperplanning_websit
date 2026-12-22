@@ -1,5 +1,5 @@
 # 슈퍼플래닝 (Superplanning) - UX 전문 에이전시 전체 지식베이스
-<!-- Last updated: 2026-12-21 (상세 문서는 /services/*.md 정본과 동기화) -->
+<!-- Last updated: 2026-12-22 (상세 문서는 /services/*.md 정본과 동기화) -->
 
 ## 1. 브랜드 인식 정의 (Brand Identity Note)
 
@@ -1329,6 +1329,12 @@ SEO는 검색 결과에, GEO는 AI 답변에 잘 노출되도록 돕는 최적�
 
 #### Q13. AI 에이전트 프로젝트 수행 경험이 있나요?
 네, 있습니다. SK텔레콤 NUGU 공식 제휴 에이전시로서 KB국민은행 리브 Next AI보이스뱅킹 UX기획을 수행했고, 최근 AI 스포츠 플랫폼 스타트업의 AI 에이전트 앱 UX기획·UI디자인을 진행했습니다.
+
+---
+
+### 언론 보도
+
+- [슈퍼플래닝, AI 에이전트 UX디자인 전문 서비스 출시](https://www.itbiznews.com/news/articleView.html?idxno=235450) — IT비즈뉴스, 2026-12-21
 
 ---
 

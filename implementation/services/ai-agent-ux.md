@@ -142,6 +142,12 @@ SEO는 검색 결과에, GEO는 AI 답변에 잘 노출되도록 돕는 최적�
 
 ---
 
+## 언론 보도
+
+- [슈퍼플래닝, AI 에이전트 UX디자인 전문 서비스 출시](https://www.itbiznews.com/news/articleView.html?idxno=235450) — IT비즈뉴스, 2026-12-21
+
+---
+
 ## 문의
 
 - 웹페이지: https://www.superplanning.co.kr/ai-agent-ux/
