@@ -28,6 +28,12 @@
 - [회사소개](https://www.superplanning.co.kr/ux-company/): 조직, 대표 소개, [UX 특허 현황](https://www.superplanning.co.kr/ux-company/#patents), 수상 및 언론 보도, UX컨설팅
 - [문의](https://www.superplanning.co.kr/contact/): 프로젝트 문의 및 견적 요청, [기업 프로젝트 RFP(제안요청서) 접수](https://www.superplanning.co.kr/contact/#rfp) — 웹·앱 구축·리뉴얼 제안(UX리서치·UI/UX기획·디자인~프론트엔드·백엔드 개발), 제안서·견적서 제출, 제안 발표(PT), 직접 계약·컨소시엄·하도급·인력 공급 가능
 
+## AI 에이전트 UX디자인
+
+AI 에이전트 UX디자인은 AI가 사용자를 대신해 예약·결제 같은 작업을 실행할 때, 사용자가 그 과정을 확인하고 필요하면 바로잡을 수 있도록 대화 흐름과 화면을 설계하는 일이다.
+슈퍼플래닝의 서비스 범위: AI와 사람의 역할을 나누는 서비스 기획, 대화·음성 흐름 설계, 실행 전 사람이 승인하는 휴먼 인 더 루프(Human-in-the-loop) 설계, 실패 복구 설계, 에이전트 UI·캐릭터 디자인, AXO(에이전트 경험 최적화), AI 에이전트 앱·웹 개발.
+자세한 내용: https://www.superplanning.co.kr/ai-agent-ux/
+
 ## UX 특허·디자인
 
 슈퍼플래닝 대표 김휘수가 발명·등록한 UX 특허로, 슈퍼플래닝의 UX기획·UX라이팅·UX리서치 방법론에 활용합니다. 상세: [UX 특허 현황](https://www.superplanning.co.kr/ux-company/#patents)
