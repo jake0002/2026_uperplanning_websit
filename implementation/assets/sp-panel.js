@@ -110,13 +110,14 @@
 
   function check() {
     var bad = null;
-    ['name', 'birth_year', 'phone', 'sido', 'sigungu', 'nationality', 'job'].forEach(function (n) {
+    ['name', 'birth_year', 'phone', 'sido', 'sigungu', 'nationality', 'job', 'major'].forEach(function (n) {
       var e = $(n), b = !String(e.value).trim(); mark(e, b); if (b && !bad) bad = [e, MSG.req];
     });
     form.querySelectorAll('fieldset[data-req]').forEach(function (fs) {
       var n = fs.querySelector('input').name, b = !vals(n).length; fs.classList.toggle('is-invalid', b);
       if (b && !bad) bad = [fs.querySelector('input'), MSG.req];
     });
+    if (nat.value && nat.value !== 'KR') { var sb = !stay.value; mark(stay, sb); if (sb && !bad) bad = [stay, MSG.req]; }   /* 310: 외국인은 체류 기간 필수 */
     var ph = normPhone($('phone').value);
     if (!bad && !/^01[016789][0-9]{7,8}$/.test(ph)) { mark($('phone'), true); bad = [$('phone'), MSG.phone]; }
     var em = $('email').value.trim();
@@ -142,13 +143,12 @@
       agree_marketing: $('agree_marketing').checked ? 1 : 0,
       lang: form.elements.lang.value, website: form.elements.website.value, t0: form.elements.t0.value
     };
-    /* 선택 동의를 하지 않으면 선택 항목은 보내지 않음(서버도 무시) */
+    /* 선택 동의(이메일·관심 분야)를 하지 않으면 선택 항목은 보내지 않음(서버도 무시) */
     /* 이메일 = 선택 동의 또는 광고 수신 동의(이메일 발송용) 중 하나라도 있으면 보냄 */
     if (opt || data.agree_marketing) data.email = $('email').value.trim();
-    if (opt) {
-      data.stay = stay.value; data.major = $('major').value.trim();
-      data.interest = vals('interest'); data.device = vals('device'); data.time = vals('time');
-    }
+    /* 310: 업종·전공·보유 기기·참여 가능 시간·(외국인) 체류 기간 = 필수 항목 */
+    data.stay = stay.value; data.major = $('major').value.trim(); data.device = vals('device'); data.time = vals('time');
+    if (opt) data.interest = vals('interest');
     var btn = form.querySelector('.sp-pf-btn'); btn.disabled = true; say(MSG.sending);
     fetch(form.getAttribute('data-endpoint'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), credentials: 'same-origin' })
       .then(function (r) { return r.json().then(function (j) { return [r.ok, j]; }); })
