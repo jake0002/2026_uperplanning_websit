@@ -211,6 +211,7 @@
       return '<a href="' + x[0] + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' tabindex="-1"><i>' + ic(x[1], 20) + '</i><span>' + x[2] + '</span></a>';
     }).join('') + '</div>' + (isEn ? '<p>SUPERPLANNING · UX design agency<br>Hanam-si, Gyeonggi-do, Republic of Korea<br>T. +82-31-699-3298 · E. jake@superplanning.co.kr</p>'
       : '<p>슈퍼플래닝 (Superplanning) · 대표 김휘수<br>경기도 하남시 미사강변동로 72, SB비즈타워 1116호<br>T. 031-699-3298 · E. jake@superplanning.co.kr</p>') +
+      (isEn || /^\/(index\.html)?$/.test(location.pathname) ? '' : '<p style="margin-top:10px;font-size:11.5px">SK텔레콤 NUGU 공식 에이전시 · 가천대학교 가족기업</p>') +   /* 311: 메인 제외 */
       '<small>Copyright © 2019–2027 SUPERPLANNING. All rights reserved.</small>';
     document.body.appendChild(f);
   }

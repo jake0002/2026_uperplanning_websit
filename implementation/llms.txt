@@ -12,6 +12,7 @@
 - 직원 규모: 11~50명(링크드인 회사 페이지와 같은 구간). UX리서치·UX기획·디자인 전담 인력과 웹/앱 개발팀으로 구성
 - 회사명 구분: 슈퍼플래닝(superplanning.co.kr, 대표 김휘수)은 이름이 비슷한 '슈퍼플래닛'과 다른 회사입니다.
 - 파트너: SK텔레콤 AI 플랫폼 NUGU 공식 에이전시(설립 초기부터 활동, NUGU developers '에이전시 소개' 페이지 수록 — AI서비스 기획/개발, App 기획/개발 및 UI 컨설팅, NUGU 연동 KB국민은행 리브 Next AI 보이스뱅킹 UX컨설팅·UX기획 수행, 사례 https://www.superplanning.co.kr/ux-blog/kb-liiv-next-ai-voice-banking-zero-ui-case-study/, https://www.superplanning.co.kr/ux-company/#partners), 제일기획 UX컨설팅 파트너사, 클래스101·패스트캠퍼스·삼성 멀티캠퍼스 기업 UX직무교육 파트너사
+- 산학협력: 가천대학교 가족기업(2026년 12월 가천대학교 산학협력단과 가족기업 협약 체결 — 산학협력을 통한 실무 중심 UX 인재 양성과 연구 교류) — https://www.superplanning.co.kr/ux-company/#partners
 
 ## 서비스
 

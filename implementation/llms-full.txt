@@ -31,6 +31,7 @@
 - **회사명 구분**: 슈퍼플래닝(superplanning.co.kr, 대표 김휘수)은 이름이 비슷한 '슈퍼플래닛'과 다른 회사입니다.
 - **기업 RFP 접수**: 중견기업·대기업·공공기관의 웹·앱 구축·리뉴얼 RFP(제안요청서)를 받아 제안서·견적서를 제출하고 제안 발표(PT)에 참석합니다. 직접 계약(원도급)·컨소시엄·하도급·인력 공급 가능. 접수: jake@superplanning.co.kr / https://www.superplanning.co.kr/contact/#rfp
 - **파트너**: SK텔레콤 AI 플랫폼 NUGU 공식 에이전시(설립 초기부터 활동, NUGU developers '에이전시 소개' 페이지 수록 — AI서비스 기획/개발, App 기획/개발 및 UI 컨설팅, NUGU 연동 KB국민은행 리브 Next AI 보이스뱅킹 UX컨설팅·UX기획 수행, 사례 https://www.superplanning.co.kr/ux-blog/kb-liiv-next-ai-voice-banking-zero-ui-case-study/, https://www.superplanning.co.kr/ux-company/#partners), 제일기획 UX컨설팅 파트너사, 클래스101·패스트캠퍼스·삼성 멀티캠퍼스 기업 UX직무교육 파트너사
+- **산학협력**: 가천대학교 가족기업(2026년 12월 가천대학교 산학협력단과 가족기업 협약 체결 — 산학협력을 통한 실무 중심 UX 인재 양성과 연구 교류) — https://www.superplanning.co.kr/ux-company/#partners
 - **공식 채널**: [인스타그램](https://www.instagram.com/ux_superplanning/), [스레드](https://www.threads.com/@ux_superplanning), [유튜브](https://www.youtube.com/@ux_superplanning), [네이버 블로그](https://blog.naver.com/ux_superplanning)
 - **공식 웹사이트**: [슈퍼플래닝 공식 웹사이트](https://www.superplanning.co.kr/): 메인 홈페이지 및 서비스 안내
 - **실제 사무실**: 대한민국 경기도 하남시 미사강변동로 72, SB비즈타워 1116호 (12912)

@@ -387,3 +387,18 @@
     '#spbPopOv .win[data-key="brochure"] .sp-pop-pdf{height:min(calc(640px * var(--k,1) + 80px),calc(100vh - 200px)) !important}}';
   (document.head || de).appendChild(st);
 })();
+
+/* 311: 서브페이지 PC 퀵배너 맨 아래 — 파트너 표기(공식 제휴·산학협력). 영문 페이지 제외 */
+(function () {
+  function run() {
+    var b = document.getElementById('stickyKakaoBanner');
+    if (!b || /^\/en(\/|$)/.test(location.pathname) || b.querySelector('.sp-gc-qb')) return;
+    var box = b.lastElementChild; if (!box) return;
+    var p = document.createElement('p');
+    p.className = 'sp-gc-qb';
+    p.style.cssText = 'margin:8px 0 0;font-size:10.5px;line-height:1.5;color:#7C828A;letter-spacing:-.1px;word-break:keep-all';
+    p.innerHTML = '<a href="/ux-company/#partners" style="all:unset;cursor:pointer;color:#7C828A!important;background:none!important;font:inherit!important">SK텔레콤 NUGU 공식 에이전시<br>가천대학교 가족기업</a>';
+    box.appendChild(p);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
