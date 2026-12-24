@@ -62,3 +62,10 @@ RedirectMatch 301 ^/ux-research/llms\.txt$ /llms.txt
 RedirectMatch 301 ^/b-preview/(.*/)?index\.html$ /$1
 RedirectMatch 301 ^/b-preview(?:/(.*))?$ /$1
 # ---- 203 b-preview cleanup (end) ----
+
+# ---- 318 legacy folders (start): old folder copies (ux_research/ etc.) -> 301 official pages (folder index only, files kept on disk) ----
+RedirectMatch 301 ^/ux_research/?(index\.html)?$ /ux-research/
+RedirectMatch 301 ^/ux_design/?(index\.html)?$ /ux-design/
+RedirectMatch 301 ^/ux_writing/?(index\.html)?$ /ux-writing/
+RedirectMatch 301 ^/ux_academy/?(index\.html)?$ /ux-academy/
+# ---- 318 legacy folders (end) ----
