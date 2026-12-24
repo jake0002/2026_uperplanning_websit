@@ -110,7 +110,7 @@
 
   function check() {
     var bad = null;
-    ['name', 'birth_year', 'phone', 'sido', 'sigungu', 'nationality', 'job', 'major'].forEach(function (n) {
+    ['name', 'birth_year', 'phone', 'email', 'sido', 'sigungu', 'nationality', 'job', 'major'].forEach(function (n) {
       var e = $(n), b = !String(e.value).trim(); mark(e, b); if (b && !bad) bad = [e, MSG.req];
     });
     form.querySelectorAll('fieldset[data-req]').forEach(function (fs) {
@@ -121,7 +121,7 @@
     var ph = normPhone($('phone').value);
     if (!bad && !/^01[016789][0-9]{7,8}$/.test(ph)) { mark($('phone'), true); bad = [$('phone'), MSG.phone]; }
     var em = $('email').value.trim();
-    if (!bad && em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) bad = [$('email'), MSG.email];
+    if (!bad && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { mark($('email'), true); bad = [$('email'), MSG.email]; }
     var by = parseInt($('birth_year').value, 10);
     if (!bad && by && new Date().getFullYear() - by < 19) bad = [$('birth_year'), MSG.age];
     if (!bad && (!$('agree_required').checked || !$('agree_age').checked)) bad = [$('agree_required').checked ? $('agree_age') : $('agree_required'), MSG.req];
@@ -143,9 +143,8 @@
       agree_marketing: $('agree_marketing').checked ? 1 : 0,
       lang: form.elements.lang.value, website: form.elements.website.value, t0: form.elements.t0.value
     };
-    /* 선택 동의(이메일·관심 분야)를 하지 않으면 선택 항목은 보내지 않음(서버도 무시) */
-    /* 이메일 = 선택 동의 또는 광고 수신 동의(이메일 발송용) 중 하나라도 있으면 보냄 */
-    if (opt || data.agree_marketing) data.email = $('email').value.trim();
+    /* 315: 이메일 = 필수 항목(항상 보냄) · 선택 동의(관심 분야)를 하지 않으면 관심 분야는 보내지 않음(서버도 무시) */
+    data.email = $('email').value.trim();
     /* 310: 업종·전공·보유 기기·참여 가능 시간·(외국인) 체류 기간 = 필수 항목 */
     data.stay = stay.value; data.major = $('major').value.trim(); data.device = vals('device'); data.time = vals('time');
     if (opt) data.interest = vals('interest');
